@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Visit | FBCNB</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<!-- FBCNB-SCHEMA -->
+<!--
+  Canonical JSON-LD for fbcnb.org. Single source of truth.
+  When updating: edit ONLY this file, then run ../site/inject-schema.ps1
+  to propagate. Both build.py and build.ps1 also embed this verbatim.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Church", "LocalBusiness"],
+      "@id": "https://fbcnb.org/#church",
+      "name": "First Baptist Church New Braunfels",
+      "alternateName": "FBCNB",
+      "url": "https://fbcnb.org/",
+      "logo": "https://fbcnb.org/_img/church-logo.svg",
+      "image": "https://fbcnb.org/_img/church-logo.svg",
+      "description": "First Baptist Church of New Braunfels is a Southern Baptist Church that cooperates with the Southern Baptist of Texas Convention and Bluebonnet Baptist Association.",
+      "telephone": "+1-830-625-9124",
+      "email": "firstbaptist@fbcnb.org",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "230 S Guenther Ave",
+        "addressLocality": "New Braunfels",
+        "addressRegion": "TX",
+        "postalCode": "78130",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.7030,
+        "longitude": -98.1245
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "12:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/fbcnb",
+        "https://www.instagram.com/fbcnb",
+        "https://www.youtube.com/@fbcnb"
+      ],
+      "department": [
+        { "@type": "Organization", "name": "First Baptist Kids Academy", "url": "https://fbcnb.org/kidsacademy/" }
+      ]
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-930",
+      "name": "Sunday Worship Service (9:30 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "09:30",
+        "endTime": "10:45"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with congregational singing led by praise team, band, and choir; expositional preaching; prayer and Scripture reading. Small Groups for all ages also at 9:30 AM."
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-1100",
+      "name": "Sunday Worship Service (11:00 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "11:00",
+        "endTime": "12:15"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with ASL interpretation at the front-left of the Sanctuary. Nursery available for infants through 4-year-olds.",
+      "accessibilityFeature": ["signLanguage"]
+    }
+  ]
+}
+</script>
+<!-- /FBCNB-SCHEMA -->
+
+</head>
+<body>
+<header class="site-header over-hero">
+  <div class="inner">
+    <a class="brand-mark" href="index.html">
+      <svg class="brand-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="3"  y="2"  width="14" height="14" fill="currentColor"/>
+  <rect x="23" y="2"  width="14" height="14" fill="currentColor"/>
+  <rect x="3"  y="22" width="14" height="14" fill="currentColor"/>
+  <rect x="23" y="22" width="14" height="14" fill="currentColor"/>
+  <rect x="18" y="14" width="4"  height="12" fill="currentColor"/>
+</svg>
+      <span class="brand-text">FIRST BAPTIST<span class="sub">NEW BRAUNFELS</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="discover.html">DISCOVER</a>
+      <a href="connect.html">CONNECT</a>
+      <a href="grow.html">GROW</a>
+      <a href="serve.html">SERVE</a>
+      <a href="kidsacademy.html">KIDS ACADEMY</a>
+      <span class="search-icon" aria-hidden="true"></span>
+      <!-- FBCNB-HAMBURGER -->
+      <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" onclick="var h=this.closest('.site-header'); h.classList.toggle('menu-open'); this.setAttribute('aria-expanded', h.classList.contains('menu-open'));">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+<section class="hero" style="background-image: url("../images/visitheader2.jpg");">
+  <div class="hero-inner">
+    <h1>VISIT</h1>
+  </div>
+</section>
+<div class="notice">Static preview clone &mdash; live site at <a href="https://fbcnb.org" target="_blank" rel="noopener">fbcnb.org</a></div>
+<article><h2>SUNDAY MORNINGS</h2>
+<ul>
+<li><strong>Small Groups:</strong> 9:30 AM (View group options here)</li>
+<li><strong>In-Person Worship Services:</strong> 9:30 &amp; 11:00 AM</li>
+<li><strong>Watch on Demand:</strong> Sermon videos are available here for replay within a couple days after they're recorded. (Livestream is currently unavailable.)</li>
+</ul>
+<h2>LOCATION</h2>
+<p>We're located at <strong>230 S. Guenther Ave.</strong> in historic downtown New Braunfels, near the McKenna Children's Museum and Granzin Bar-B-Q. Our main parking lot is accessible from Guenther Ave. and Lee St.</p>
+<p>CTA: CAMPUS MAP</p>
+<h2>PARKING &amp; DROP OFF</h2>
+<p>Our main parking lot is accessible from Guenther Ave. and Lee St. Visitor and Handicap parking is available nearest the Sanctuary. Our friendly parking lot team members will be happy to help direct you to those spaces, and to where you need to go once you've parked. Our Welcome Center is located just inside the Main Entrance, and the Welcome Team will be happy to help you. Additional parking is available along the streets and in two annexes across Guenther Ave. from the church. There's an easy access drop-off zone in our main lot, under the awning nearest the Sanctuary.</p>
+<h2>WHAT TO EXPECT (Accordion / Expand-collapse)</h2>
+<h3>What are services like?</h3>
+<p>We open by singing together as a congregation, led by our praise team, band, and choir. Music varies from hymns to current worship songs. Song lyrics are projected on screens so you can sing along and/or engage however you feel comfortable. Services are just over an hour and also include a time of prayer and Scripture reading. Preaching is typically expositional, detailing the meaning of a passage of Scripture in context, exalting Christ, and calling the listener to action. Link: Worship Playlist</p>
+<h3>Do you have interpretation for the Deaf?</h3>
+<p>Yes! During the 11:00 AM service, an interpreter is situated at the front left of the Sanctuary as you walk in.</p>
+<h3>What should I wear?</h3>
+<p>You'll see a variety of styles from casual to informal. You'll see gents in jeans, slacks, polos, button-down shirts, tees, and some in suits. You'll see ladies in jeans, trousers, capris, dresses, skirts, blouses, tees, sandals, boots, etc. You'll see more Sunday finest, particularly as we celebrate Christmas and Resurrection Sunday. Even in summer, if you tend to feel cold in air-conditioning, you might like to bring a light sweater, wrap, or jacket.</p>
+<h3>What about my kids?</h3>
+<p><strong>Sunday Mornings Small Groups</strong> are available for all ages at 9:30.</p>
+<ul>
+<li>Babies-Kindergarten, check in just inside the Children's Entrance.</li>
+<li>Grades 1-6, as you enter the Children's Entrance, take an immediate right to go up Stair 2. Check in upstairs at the Stair 2 landing.</li>
+</ul>
+<p>Please allow around ten minutes the first time you check in. Children can have fun discovering God and making friends in a secure facility. All our volunteers have completed background checks and must renew every two years.</p>
+<p>During the 11:00 worship service, the nursery is available for infants through 4-year-olds. Check in just inside the Children's Entrance. Please allow around ten minutes the first time you check in. Children 5+ are invited to participate in the worship service with their families. Children's Activity Bags are available at the Welcome Center in the Sanctuary foyer. Please return bags after the service.</p>
+<p>Discover more on our Children's webpage.</p>
+<h3>What if I need to step out?</h3>
+<p>Worship streams to screens in the Sanctuary Foyer and in the nearby Atrium so that you can still be a part of worship if you need to step out momentarily. There is ample seating in both spaces, and the Atrium also features two rocking chairs if needed.</p></article>
+<!-- FBCNB-NEWSLETTER -->
+<section class="newsletter-band" aria-label="Newsletter signup">
+  <div class="newsletter-inner">
+    <h2>Stay in the loop</h2>
+    <p class="lede">A short weekly note on this Sunday's sermon and what's coming up.</p>
+    <form class="newsletter-form" action="mailto:firstbaptist@fbcnb.org" method="post" enctype="text/plain">
+      <label>
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="newsletter-fineprint">We'll only email about church updates. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="ftr-cta">
+    <a class="btn-ghost" href="events.html">Events</a>
+    <a class="btn-ghost" href="give.html">Giving</a>
+  </div>
+  <div class="ftr-cols">
+    <div>
+      <h4>First Baptist Church</h4>
+      230 S Guenther Ave<br/>
+      New Braunfels, Texas 78130<br/>
+      830-625-9124<br/>
+      <a href="mailto:firstbaptist@fbcnb.org">firstbaptist@fbcnb.org</a>
+    </div>
+    <div>
+      <h4>Sunday Mornings</h4>
+      9:30 &amp; 11:00 - Worship<br/>
+      9:30 - Small Groups
+    </div>
+    <div>
+      <h4>Connect</h4>
+      Facebook &middot; Instagram &middot; YouTube<br/>
+      <a href="connect.html">Connect Card</a><br/>
+      <a href="forms.html">Prayer Request</a>
+    </div>
+  </div>
+  <div class="copyright">
+    Static preview rebuilt from fbcnb.org content. Original site &copy; First Baptist Church New Braunfels.
+  </div>
+</footer>
+
+<!-- FBCNB-MOBILEBAR -->
+<nav class="mobile-action-bar" aria-label="Mobile quick actions">
+  <a href="plan-your-visit.html">Plan a Visit</a>
+  <a href="sermons.html">Watch</a>
+  <a href="give.html">Give</a>
+</nav>
+
+<!-- FBCNB-MOBILE-JS -->
+<script>
+(function() {
+  document.querySelectorAll('.site-nav a').forEach(function(a) {
+    a.addEventListener('click', function() {
+      var h = a.closest('.site-header');
+      if (h) h.classList.remove('menu-open');
+    });
+  });
+})();
+</script>
+</body>
+</html>

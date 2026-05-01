@@ -1,0 +1,75 @@
+# ─────────────────────────────────────────────────────────
+# Internal planning, review, and decision artifacts
+# (kept local — not appropriate for a public repo)
+# ─────────────────────────────────────────────────────────
+data/redesign-outline-*.md
+data/site-analysis-report.md
+data/phase-1-sitemap-and-wireframes.md
+data/phase-2-visual-system.md
+data/phase-3-build-plan.md
+data/devlin-*.md
+data/marcy-*.md
+data/nora-*.md
+data/vega-*.md
+data/elder-decision-note.md
+data/content-audit.md
+
+# Working CSVs that may contain contact info beyond what's already public
+data/contacts.csv
+data/inventory.csv
+
+# Older session folder under data/
+data/sessions/
+
+# ─────────────────────────────────────────────────────────
+# Session wrap-up logs (private working notes)
+# ─────────────────────────────────────────────────────────
+session-*/
+
+# ─────────────────────────────────────────────────────────
+# Backups (large zips, local only)
+# ─────────────────────────────────────────────────────────
+backups/
+
+# ─────────────────────────────────────────────────────────
+# Empty placeholder folder
+# ─────────────────────────────────────────────────────────
+assets/
+
+# ─────────────────────────────────────────────────────────
+# Python build cruft
+# ─────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ─────────────────────────────────────────────────────────
+# Temporary / backup files
+# ─────────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.swp
+*~
+
+# ─────────────────────────────────────────────────────────
+# Image-download script logs (run-time output, not source)
+# ─────────────────────────────────────────────────────────
+images/download.log
+images/download-*.log
+
+# ─────────────────────────────────────────────────────────
+# OS clutter
+# ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─────────────────────────────────────────────────────────
+# Editor/IDE clutter
+# ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+.project
+.classpath

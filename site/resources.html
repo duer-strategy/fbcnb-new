@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Resources | FBCNB</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<!-- FBCNB-SCHEMA -->
+<!--
+  Canonical JSON-LD for fbcnb.org. Single source of truth.
+  When updating: edit ONLY this file, then run ../site/inject-schema.ps1
+  to propagate. Both build.py and build.ps1 also embed this verbatim.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Church", "LocalBusiness"],
+      "@id": "https://fbcnb.org/#church",
+      "name": "First Baptist Church New Braunfels",
+      "alternateName": "FBCNB",
+      "url": "https://fbcnb.org/",
+      "logo": "https://fbcnb.org/_img/church-logo.svg",
+      "image": "https://fbcnb.org/_img/church-logo.svg",
+      "description": "First Baptist Church of New Braunfels is a Southern Baptist Church that cooperates with the Southern Baptist of Texas Convention and Bluebonnet Baptist Association.",
+      "telephone": "+1-830-625-9124",
+      "email": "firstbaptist@fbcnb.org",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "230 S Guenther Ave",
+        "addressLocality": "New Braunfels",
+        "addressRegion": "TX",
+        "postalCode": "78130",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.7030,
+        "longitude": -98.1245
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "12:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/fbcnb",
+        "https://www.instagram.com/fbcnb",
+        "https://www.youtube.com/@fbcnb"
+      ],
+      "department": [
+        { "@type": "Organization", "name": "First Baptist Kids Academy", "url": "https://fbcnb.org/kidsacademy/" }
+      ]
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-930",
+      "name": "Sunday Worship Service (9:30 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "09:30",
+        "endTime": "10:45"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with congregational singing led by praise team, band, and choir; expositional preaching; prayer and Scripture reading. Small Groups for all ages also at 9:30 AM."
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-1100",
+      "name": "Sunday Worship Service (11:00 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "11:00",
+        "endTime": "12:15"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with ASL interpretation at the front-left of the Sanctuary. Nursery available for infants through 4-year-olds.",
+      "accessibilityFeature": ["signLanguage"]
+    }
+  ]
+}
+</script>
+<!-- /FBCNB-SCHEMA -->
+
+</head>
+<body>
+<header class="site-header over-hero">
+  <div class="inner">
+    <a class="brand-mark" href="index.html">
+      <svg class="brand-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="3"  y="2"  width="14" height="14" fill="currentColor"/>
+  <rect x="23" y="2"  width="14" height="14" fill="currentColor"/>
+  <rect x="3"  y="22" width="14" height="14" fill="currentColor"/>
+  <rect x="23" y="22" width="14" height="14" fill="currentColor"/>
+  <rect x="18" y="14" width="4"  height="12" fill="currentColor"/>
+</svg>
+      <span class="brand-text">FIRST BAPTIST<span class="sub">NEW BRAUNFELS</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="discover.html">DISCOVER</a>
+      <a href="connect.html">CONNECT</a>
+      <a href="grow.html">GROW</a>
+      <a href="serve.html">SERVE</a>
+      <a href="kidsacademy.html">KIDS ACADEMY</a>
+      <span class="search-icon" aria-hidden="true"></span>
+      <!-- FBCNB-HAMBURGER -->
+      <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" onclick="var h=this.closest('.site-header'); h.classList.toggle('menu-open'); this.setAttribute('aria-expanded', h.classList.contains('menu-open'));">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+<section class="hero" style="background-image: url("../images/resourcesheader.jpg");">
+  <div class="hero-inner">
+    <h1>RESOURCES</h1>
+  </div>
+</section>
+<div class="notice">Static preview clone &mdash; live site at <a href="https://fbcnb.org" target="_blank" rel="noopener">fbcnb.org</a></div>
+<article><h2>FBCNB Wants to Resource You</h2>
+<p>Our mission is to lead people to Jesus and our purpose is to glorify God. We hope these resources will help you do both as we learn and grow together.</p>
+<h2>Apps</h2>
+<ul>
+<li>Legacy Standard Bible App</li>
+<li>PrayerMate</li>
+</ul>
+<h2>Recommended Books</h2>
+<h3>Marriage/Family</h3>
+<ul>
+<li><em>Shepherding a Child's Heart</em> — Tedd Tripp</li>
+<li><em>What Did You Expect?</em> — Paul Tripp</li>
+<li><em>When Sinners Say, "I Do"</em> — Dave Harvey</li>
+<li><em>Your Family God's Way</em> — Wayne Mack</li>
+<li><em>The Excellent Wife</em> — Martha Peace</li>
+<li><em>The Exemplary Husband</em> — Stuart Scott</li>
+<li><em>Parenting: 14 Principles That Can Radically Change Your Family</em> — Paul Tripp</li>
+<li><em>Being a Dad Who Leads</em> — John MacArthur</li>
+<li><em>Missional Motherhood: The Everyday Ministry of Motherhood in the Grand Plan of God</em> — Gloria Furman</li>
+<li><em>Disciplines of a Godly Man</em> — Kent Hughes</li>
+<li><em>Disciplines of a Godly Woman</em> — Barbara Hughes</li>
+</ul>
+<h3>Christian Living</h3>
+<ul>
+<li><em>The Gospel and Personal Evangelism</em> — Mark Dever</li>
+<li><em>Evangelism and the Sovereignty of God</em> — J. I. Packer</li>
+<li><em>Just Do Something: A Liberating Approach to Finding God's Will</em> — Kevin DeYoung</li>
+<li><em>Do More Better: A Practical Guide To Productivity</em> — Tim Challies</li>
+<li><em>Discipline of Spiritual Discernment</em> — Tim Challies</li>
+<li><em>Right Thinking in a World Gone Wrong</em> — John MacArthur</li>
+<li><em>Spiritual Disciplines for the Christian Life</em> — Donald S. Whitney</li>
+</ul>
+<h3>Church</h3>
+<ul>
+<li><em>Nine Marks of a Healthy Church</em> — Mark Dever</li>
+<li><em>The Master's Plan for the Church</em> — John MacArthur</li>
+<li><em>The Church: The Gospel Made Visible</em> — Mark Dever</li>
+<li><em>The Trellis and the Vine</em> — Colin Marshall and Tony Payne</li>
+<li><em>Don't Fire Your Church Members</em> — Jonathan Leeman</li>
+<li><em>The Deliberate Church</em> — Mark Dever and Paul Alexander</li>
+</ul>
+<h3>General Theology</h3>
+<ul>
+<li><em>The Message of the Old Testament: Promises Made</em> — Mark Dever</li>
+<li><em>The Message of the New Testament: Promises Kept</em> — Mark Dever</li>
+<li><em>What Is the Gospel?</em> — Greg Gilbert</li>
+<li><em>Systematic Theology: An Introduction to Biblical Doctrine</em> — Wayne Grudem</li>
+<li><em>Knowing God</em> — J.I. Packer</li>
+<li><em>The Holiness of God</em> — R.C. Sproul</li>
+<li><em>Holiness</em> — J.C. Ryle</li>
+<li><em>The Gospel According to Jesus</em> — John MacArthur</li>
+<li><em>Chosen by God</em> — R.C. Sproul</li>
+<li><em>Attributes of God</em> — A.W. Tozer</li>
+<li><em>The Knowledge of the Holy</em> — A.W. Tozer</li>
+<li><em>God is the Gospel</em> — John Piper</li>
+<li><em>Ashamed of the Gospel</em> — John MacArthur</li>
+<li><em>The Cross of Christ</em> — John Stott</li>
+<li><em>None Like Him</em> — Jen Wilken</li>
+<li><em>A Peculiar Glory</em> — John Piper</li>
+</ul>
+<h3>Sanctification</h3>
+<ul>
+<li><em>The Discipline of Grace</em> — Jerry Bridges</li>
+<li><em>Trusting God: Even When Life Hurts</em> — Jerry Bridges</li>
+<li><em>Instruments in the Redeemer's Hands</em> — Paul David Tripp</li>
+<li><em>Respectable Sins</em> — Jerry Bridges</li>
+</ul>
+<h3>Prayer</h3>
+<ul>
+<li><em>The Valley of Vision: A Collection of Puritan Prayers &amp; Devotions</em></li>
+<li><em>Praying the Bible</em> — Donald Whitney</li>
+<li><em>The Power in Prayer</em> — Charles Spurgeon</li>
+</ul>
+<h2>Bible Reading Plans</h2>
+<ul>
+<li>Five Day Bible Reading Schedule</li>
+<li>The Discipleship Journal Bible Reading Plan</li>
+<li>Read the Bible for Life — One Year Chronological Reading Plan</li>
+<li>52 Week Bible Reading Plan</li>
+<li>Every Day in the Word Bible Reading Plan</li>
+<li>ESV Outreach Bible Reading Plan</li>
+<li>Robert Murray M'Cheyne Bible Reading Plan</li>
+<li>Two-Year Bible Reading Plan</li>
+<li>Read at Your Own Pace (Bible Reading Chart)</li>
+<li>5x5x5 New Testament Reading Plan</li>
+<li>Professor Grant Horner's Bible Reading System</li>
+</ul>
+<h2>Websites</h2>
+<ul>
+<li>Southern Baptist Convention (SBC)</li>
+<li>North American Mission Board (NAMB)</li>
+<li>The Baptist Faith and Message</li>
+<li>International Mission Board (IMB)</li>
+<li>Southern Baptists of Texas Convention (SBTC)</li>
+<li>Bluebonnet Baptist Association (BBA)</li>
+<li>Lifeway</li>
+<li>Bless Every Home</li>
+<li>Bible Project</li>
+</ul></article>
+<!-- FBCNB-NEWSLETTER -->
+<section class="newsletter-band" aria-label="Newsletter signup">
+  <div class="newsletter-inner">
+    <h2>Stay in the loop</h2>
+    <p class="lede">A short weekly note on this Sunday's sermon and what's coming up.</p>
+    <form class="newsletter-form" action="mailto:firstbaptist@fbcnb.org" method="post" enctype="text/plain">
+      <label>
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="newsletter-fineprint">We'll only email about church updates. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="ftr-cta">
+    <a class="btn-ghost" href="events.html">Events</a>
+    <a class="btn-ghost" href="give.html">Giving</a>
+  </div>
+  <div class="ftr-cols">
+    <div>
+      <h4>First Baptist Church</h4>
+      230 S Guenther Ave<br/>
+      New Braunfels, Texas 78130<br/>
+      830-625-9124<br/>
+      <a href="mailto:firstbaptist@fbcnb.org">firstbaptist@fbcnb.org</a>
+    </div>
+    <div>
+      <h4>Sunday Mornings</h4>
+      9:30 &amp; 11:00 - Worship<br/>
+      9:30 - Small Groups
+    </div>
+    <div>
+      <h4>Connect</h4>
+      Facebook &middot; Instagram &middot; YouTube<br/>
+      <a href="connect.html">Connect Card</a><br/>
+      <a href="forms.html">Prayer Request</a>
+    </div>
+  </div>
+  <div class="copyright">
+    Static preview rebuilt from fbcnb.org content. Original site &copy; First Baptist Church New Braunfels.
+  </div>
+</footer>
+
+<!-- FBCNB-MOBILEBAR -->
+<nav class="mobile-action-bar" aria-label="Mobile quick actions">
+  <a href="plan-your-visit.html">Plan a Visit</a>
+  <a href="sermons.html">Watch</a>
+  <a href="give.html">Give</a>
+</nav>
+
+<!-- FBCNB-MOBILE-JS -->
+<script>
+(function() {
+  document.querySelectorAll('.site-nav a').forEach(function(a) {
+    a.addEventListener('click', function() {
+      var h = a.closest('.site-header');
+      if (h) h.classList.remove('menu-open');
+    });
+  });
+})();
+</script>
+</body>
+</html>

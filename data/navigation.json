@@ -1,0 +1,45 @@
+{
+  "primary_nav_observed": [
+    { "label": "I'm New", "url": "/discover/", "subnav": [
+      { "label": "About God", "url": "/god/" },
+      { "label": "Visit", "url": "/visit/" },
+      { "label": "Beliefs", "url": "/beliefs/" },
+      { "label": "Staff", "url": "/staff/" },
+      { "label": "Discover First (Membership)", "url": "/discoverfirst/" }
+    ]},
+    { "label": "Connect", "url": "/connect/", "subnav": [
+      { "label": "Events", "url": "/events/" },
+      { "label": "Small Groups", "url": "/smallgroups/" },
+      { "label": "Children", "url": "/children/" },
+      { "label": "Students", "url": "/students/" },
+      { "label": "Young Adults", "url": "/youngadults/" },
+      { "label": "Adults", "url": "/adults/" },
+      { "label": "Seniors", "url": "/seniors/" }
+    ]},
+    { "label": "Grow", "url": "/grow/", "subnav": [
+      { "label": "Sermons", "url": "/grow/sermons/" },
+      { "label": "Blog", "url": "/blog/" },
+      { "label": "Resources", "url": "/resources/" },
+      { "label": "GriefShare", "url": "/griefshare/" }
+    ]},
+    { "label": "Serve", "url": "/serve/", "subnav": [
+      { "label": "Serve the Church", "url": "/serve/church/" },
+      { "label": "Serve the Community", "url": "/serve/community/" },
+      { "label": "Serve the World", "url": "/serve/world/" }
+    ]},
+    { "label": "Give", "url": "/give/" },
+    { "label": "Kids Academy", "url": "/kidsacademy/" }
+  ],
+  "footer_or_special": [
+    { "label": "Search", "url": "/search/" },
+    { "label": "Forms", "url": "/forms/" },
+    { "label": "Elders", "url": "/elders/" },
+    { "label": "Building Fund", "url": "/building/" },
+    { "label": "Christmas (seasonal)", "url": "/christmas/" }
+  ],
+  "stale_or_test_pages": [
+    { "label": "Athletics (TEST)", "url": "/athletics/", "note": "Stub page from 2022 — recommend deletion or redesign" },
+    { "label": "JV Test", "url": "/jvtest/", "note": "Internal test page — exclude from new site" },
+    { "label": "Design System", "url": "/design-system/", "note": "Internal — exclude from new site" }
+  ]
+}

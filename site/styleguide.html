@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Styleguide | FBCNB</title>
+<meta name="description" content="Internal component reference for fbcnb.org. Every atom, molecule, and organism in the Phase 2 visual system, with states and notes." />
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<!-- FBCNB-SCHEMA -->
+<style>
+.sg-page { padding-top: 90px; }
+.sg-page-header {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px 32px 32px;
+  border-bottom: 0.5px solid var(--line);
+}
+/* Page demos gallery (Phase 3 review pass) */
+.sg-demos-band {
+  background: var(--paper-soft);
+  border-bottom: 0.5px solid var(--line);
+  padding: 36px 32px 48px;
+}
+.sg-demos-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+.sg-demos-band h2 {
+  font-family: var(--sans);
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin: 0 0 6px;
+}
+.sg-demos-band .demos-lede {
+  font-family: var(--serif);
+  font-size: 16px;
+  color: var(--muted);
+  margin: 0 0 24px;
+  max-width: 640px;
+}
+.sg-demo-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+.sg-demo-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md, 8px);
+  padding: 18px 20px;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+.sg-demo-card:hover { transform: translateY(-2px); border-color: var(--teal); box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.sg-demo-card a { text-decoration: none; color: var(--ink); display: block; }
+.sg-demo-card .tag {
+  display: inline-block;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sage);
+  background: rgba(113,183,144,0.12);
+  padding: 3px 8px;
+  border-radius: var(--radius-pill, 999px);
+  margin-bottom: 10px;
+}
+.sg-demo-card h3 {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 17px;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+.sg-demo-card p {
+  font-family: var(--serif);
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 12px;
+  line-height: 1.45;
+}
+.sg-demo-card .open {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--teal);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.sg-demo-card:hover .open { text-decoration: underline; text-underline-offset: 3px; }
+.sg-page-header h1 {
+  font-family: var(--sans);
+  font-weight: 900;
+  font-size: 49px;
+  color: var(--ink);
+  margin: 0 0 8px;
+  line-height: 1;
+}
+.sg-page-header p {
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--muted);
+  margin: 0;
+}
+.sg-toc {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px 32px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 8px 24px;
+  background: var(--paper-soft);
+  border-bottom: 0.5px solid var(--line);
+}
+.sg-toc a {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--teal);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+.sg-toc a:hover { color: var(--sage); text-decoration: underline; }
+.sg-section {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 64px 32px;
+  border-bottom: 0.5px solid var(--line);
+}
+.sg-section:last-child { border-bottom: none; }
+.sg-eyebrow {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--sage);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+.sg-section h2 {
+  font-family: var(--sans);
+  font-weight: 900;
+  font-size: 38px;
+  color: var(--ink);
+  margin: 0 0 12px;
+  line-height: 1.05;
+}
+.sg-section .lede {
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--muted);
+  margin: 0 0 32px;
+  max-width: 640px;
+}
+.sg-component { margin: 0 0 40px; }
+.sg-component:last-child { margin-bottom: 0; }
+.sg-component .label {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--teal);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+.sg-component .name {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+.sg-component .anatomy {
+  font-family: var(--serif);
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
+.sg-demo {
+  background: var(--paper);
+  border: 0.5px solid var(--line);
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.sg-demo.column { flex-direction: column; align-items: stretch; }
+.sg-demo.dark { background: var(--teal); }
+.sg-demo.photo {
+  background: linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.45)), #888780;
+}
+.sg-swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+.sg-swatch {
+  border: 0.5px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.sg-swatch .chip { height: 56px; }
+.sg-swatch .info { padding: 8px 10px; }
+.sg-swatch .info .key {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--ink);
+  margin: 0;
+}
+.sg-swatch .info .val {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--muted);
+  margin: 0;
+}
+.sg-typescale > div {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 0.5px solid var(--line);
+}
+.sg-typescale > div:last-child { border-bottom: 0; }
+.sg-typescale .meta {
+  font-family: var(--sans);
+  font-size: 11px;
+  color: var(--muted);
+  width: 90px;
+  flex-shrink: 0;
+}
+.sg-spacing-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 0;
+}
+.sg-spacing-row .label {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--muted);
+  width: 36px;
+  flex-shrink: 0;
+  margin: 0;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.sg-spacing-row .bar { background: var(--teal); height: 8px; }
+.sg-note {
+  background: #fff8e1;
+  border-left: 3px solid var(--accent, #b78a3b);
+  padding: 12px 16px;
+  font-family: var(--sans);
+  font-size: 13px;
+  color: #6e5418;
+  border-radius: 4px;
+  margin: 16px 0 0;
+}
+@media (max-width: 480px) {
+  .sg-page-header h1 { font-size: 36px; }
+  .sg-section { padding: 48px 20px; }
+  .sg-section h2 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="brand-mark" href="index.html">
+      <svg class="brand-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="3"  y="2"  width="14" height="14" fill="currentColor"/>
+        <rect x="23" y="2"  width="14" height="14" fill="currentColor"/>
+        <rect x="3"  y="22" width="14" height="14" fill="currentColor"/>
+        <rect x="23" y="22" width="14" height="14" fill="currentColor"/>
+        <rect x="18" y="14" width="4"  height="12" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">FIRST BAPTIST<span class="sub">NEW BRAUNFELS</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="discover.html">DISCOVER</a>
+      <a href="connect.html">CONNECT</a>
+      <a href="grow.html">GROW</a>
+      <a href="serve.html">SERVE</a>
+      <a href="kidsacademy.html">KIDS ACADEMY</a>
+      <span class="search-icon" aria-hidden="true"></span>
+      <!-- FBCNB-HAMBURGER -->
+      <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" onclick="var h=this.closest('.site-header'); h.classList.toggle('menu-open'); this.setAttribute('aria-expanded', h.classList.contains('menu-open'));">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="notice" style="background:#fff8e1; border-bottom:1px solid #f0d97a; padding:10px 20px; color:#6e5418; font-family:'Inter',sans-serif; font-size:13px; text-align:center;">
+  <strong>Phase 3 reference</strong> — this styleguide reflects Phase 3 tokens (PT Serif body, deep teal #26585d, weight 900 displays).
+  The site has since moved to <strong>Phase 4 modern-minimal</strong> (Inter throughout, softer teal #2c6168, weight 700 displays).
+  See <a href="README.md">README.md</a> for the current spec; refresh of this page is pending.
+</div>
+<main class="sg-page">
+
+<div class="sg-page-header">
+  <h1>Styleguide</h1>
+  <p>Internal component reference. Every atom, molecule, and organism from the Phase 2 visual system. <em>Not indexed.</em> Pair with the Phase 2 spec doc.</p>
+</div>
+
+<!-- PAGE DEMOS — Phase 3 review pass -->
+<section class="sg-demos-band" aria-label="Page demos">
+  <div class="sg-demos-inner">
+    <h2>Phase 3 Page Demos</h2>
+    <p class="demos-lede">Live pages built on the Phase 2 system. Click any card to open the rendered page in this tab; use back to return to the styleguide.</p>
+    <ul class="sg-demo-grid">
+      <li class="sg-demo-card">
+        <a href="index.html">
+          <span class="tag">W01 &middot; Homepage</span>
+          <h3>Home</h3>
+          <p>Rotator hero, This Sunday eyebrow band, mission, latest sermon, tile row, footer.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="plan-your-visit.html">
+          <span class="tag">W02 &middot; Funnel</span>
+          <h3>Plan a Visit</h3>
+          <p>Above-fold info card, peer-trust testimonial slot, save-spot form. Primary conversion target.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="sermons.html">
+          <span class="tag">W04 &middot; Archive</span>
+          <h3>Sermons (Archive)</h3>
+          <p>Page hero, featured Latest Sermon, search/filters, current series strip, 10-card grid, pagination.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="sermon-praise.html">
+          <span class="tag">W05 &middot; Detail</span>
+          <h3>Single Sermon</h3>
+          <p>Crumbs, sermon head, video frame, audio row, scripture block (KJV), notes, speaker, share, prev/next, related.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="children.html">
+          <span class="tag">W03 &middot; Audience</span>
+          <h3>Children</h3>
+          <p>Image hero, audience lede, three-card weekly rhythm, Kids Academy CTA, events, Doug Dunnavant leader band.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="students.html">
+          <span class="tag">W03 &middot; Audience</span>
+          <h3>Students</h3>
+          <p>Grades 7&ndash;12 lede, three rhythm cards, Pasta &amp; DNow event rows, Deryl Duer leader band w/ socials.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="youngadults.html">
+          <span class="tag">W03 &middot; Audience</span>
+          <h3>Young Adults</h3>
+          <p>Text-only page hero, Colossians 1:9 verse anchor, four rhythm cards, Doug + Jowers leader band.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="adults.html">
+          <span class="tag">W03 &middot; Audience</span>
+          <h3>Adults</h3>
+          <p>Three-section rhythm: Men, Women, All-Adult Fellowship. Find a Small Group CTA in lede.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="seniors.html">
+          <span class="tag">W03 &middot; Audience</span>
+          <h3>Senior Adults</h3>
+          <p>Text-only page hero, mission lede, six rhythm cards across Music &amp; Worship and Fellowship &amp; Food.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+      <li class="sg-demo-card">
+        <a href="beliefs.html">
+          <span class="tag">W06 &middot; Doctrine</span>
+          <h3>Beliefs</h3>
+          <p>Purpose &amp; Mission cards (with Scripture pull-quotes), then a 21-item Baptist Faith and Message accordion with Expand / Collapse All controls.</p>
+          <span class="open">Open &rarr;</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<nav class="sg-toc" aria-label="Component sections">
+  <a href="#colors">Colors</a>
+  <a href="#typography">Typography</a>
+  <a href="#spacing">Spacing</a>
+  <a href="#radius">Radius</a>
+  <a href="#buttons">Buttons</a>
+  <a href="#inputs">Inputs</a>
+  <a href="#badges">Badges</a>
+  <a href="#cards">Cards</a>
+  <a href="#sermon-card">Sermon card</a>
+  <a href="#staff-card">Staff card</a>
+  <a href="#testimonial">Testimonial</a>
+  <a href="#this-sunday">This Sunday band</a>
+  <a href="#newsletter">Newsletter</a>
+  <a href="#bands">Bands</a>
+  <a href="#tile-row">Tile row</a>
+  <a href="#header">Header</a>
+  <a href="#footer">Footer</a>
+  <a href="#mobile-bar">Mobile bar</a>
+</nav>
+
+<section id="colors" class="sg-section">
+  <p class="sg-eyebrow">Atom</p>
+  <h2>Colors</h2>
+  <p class="lede">Brand palette is restrained. Two-color emphasis: teal for primary, sage for accent. Body text is ink, never black.</p>
+
+  <div class="sg-component">
+    <p class="label">Brand</p>
+    <div class="sg-swatches">
+      <div class="sg-swatch"><div class="chip" style="background:#26585d"></div><div class="info"><p class="key">Teal</p><p class="val">#26585d &middot; --teal</p></div></div>
+      <div class="sg-swatch"><div class="chip" style="background:#71b790"></div><div class="info"><p class="key">Sage</p><p class="val">#71b790 &middot; --sage</p></div></div>
+      <div class="sg-swatch"><div class="chip" style="background:#545859"></div><div class="info"><p class="key">Ink</p><p class="val">#545859 &middot; --ink</p></div></div>
+      <div class="sg-swatch"><div class="chip" style="background:#808080"></div><div class="info"><p class="key">Muted</p><p class="val">#808080 &middot; --muted</p></div></div>
+      <div class="sg-swatch"><div class="chip" style="background:#d5d7d7"></div><div class="info"><p class="key">Line</p><p class="val">#d5d7d7 &middot; --line</p></div></div>
+      <div class="sg-swatch"><div class="chip" style="background:#f7f7f7;border-bottom:0.5px solid var(--line)"></div><div class="info"><p class="key">Paper soft</p><p class="val">#f7f7f7 &middot; --paper-soft</p></div></div>
+    </div>
+  </div>
+
+  <div class="sg-component">
+    <p class="label">Semantic</p>
+    <div class="sg-swatches">
+      <div class="sg-swatch"><div class="chip" style="background:#1D9E75"></div><div class="info"><p class="key">Success</p><p class="val">#1D9E75</p></div></div>
+      <div class="sg-swatch"><div class="chip" style="background:#BA7517"></div><div class="info"><p class="key">Warning</p><p class="val">#BA7517</p></div></div>
+      <div class="sg-swatch"><div class="chip" style="background:#A32D2D"></div><div class="info"><p class="key">Danger</p><p class="val">#A32D2D</p></div></div>
+      <div class="sg-swatch"><div class="chip" style="background:#185FA5"></div><div class="info"><p class="key">Info</p><p class="val">#185FA5</p></div></div>
+    </div>
+    <p class="sg-note">Semantic colors are for state messaging only (form errors, success notices, warnings). Never use them for general accent or branding.</p>
+  </div>
+</section>
+
+<section id="typography" class="sg-section">
+  <p class="sg-eyebrow">Atom</p>
+  <h2>Typography</h2>
+  <p class="lede">Two font families. Two weights only (700 and 900 in sans). Modular scale at 1.25 ratio. Sentence case everywhere except eyebrows and page-hero H1.</p>
+
+  <div class="sg-component">
+    <p class="label">Type scale</p>
+    <div class="sg-demo column sg-typescale">
+      <div><span class="meta">13 / eyebrow</span><span style="font-family:var(--sans); font-size:13px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:var(--teal);">A southern baptist church</span></div>
+      <div><span class="meta">16 / small</span><span style="font-family:var(--serif); font-size:16px;">Small body or button label</span></div>
+      <div><span class="meta">19 / body</span><span style="font-family:var(--serif); font-size:19px;">Reading body text in PT Serif at 19 pixels.</span></div>
+      <div><span class="meta">22 / h3</span><span style="font-family:var(--sans); font-size:22px; font-weight:800; color:var(--teal);">Sub-section heading</span></div>
+      <div><span class="meta">31 / h3 strong</span><span style="font-family:var(--sans); font-size:31px; font-weight:800;">Heavy sub-heading</span></div>
+      <div><span class="meta">38 / h2</span><span style="font-family:var(--sans); font-size:38px; font-weight:900; color:var(--sage); line-height:1.05;">Section heading</span></div>
+      <div><span class="meta">49 / h1 page</span><span style="font-family:var(--sans); font-size:49px; font-weight:900; line-height:1;">Page hero</span></div>
+      <div><span class="meta">76 / display</span><span style="font-family:var(--sans); font-size:64px; font-weight:900; line-height:1;">Sundays 9:30</span></div>
+    </div>
+    <p class="sg-note">Display sizes 76 and 96 are reserved for homepage hero only. Never use 96 below desktop breakpoint &mdash; collapse to 64 at &le;800px, 44 at &le;480px.</p>
+  </div>
+</section>
+
+<section id="spacing" class="sg-section">
+  <p class="sg-eyebrow">Atom</p>
+  <h2>Spacing</h2>
+  <p class="lede">8-based scale, with 4 as the smallest detail unit. Every margin, padding, and gap snaps to this scale. Never use a value that isn't on it.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo column">
+      <div class="sg-spacing-row"><p class="label">4</p><span class="bar" style="width:4px"></span></div>
+      <div class="sg-spacing-row"><p class="label">8</p><span class="bar" style="width:8px"></span></div>
+      <div class="sg-spacing-row"><p class="label">12</p><span class="bar" style="width:12px"></span></div>
+      <div class="sg-spacing-row"><p class="label">16</p><span class="bar" style="width:16px"></span></div>
+      <div class="sg-spacing-row"><p class="label">24</p><span class="bar" style="width:24px"></span></div>
+      <div class="sg-spacing-row"><p class="label">32</p><span class="bar" style="width:32px"></span></div>
+      <div class="sg-spacing-row"><p class="label">48</p><span class="bar" style="width:48px"></span></div>
+      <div class="sg-spacing-row"><p class="label">72</p><span class="bar" style="width:72px"></span></div>
+      <div class="sg-spacing-row"><p class="label">120</p><span class="bar" style="width:120px"></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="radius" class="sg-section">
+  <p class="sg-eyebrow">Atom</p>
+  <h2>Radius</h2>
+  <p class="lede">Four values. No off-spec rounding. Pills only when the element is genuinely a pill.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo">
+      <div style="background:var(--paper-soft); border:0.5px solid var(--line); width:90px; height:60px; border-radius:3px; display:flex; align-items:center; justify-content:center; font-family:var(--sans); font-size:12px; color:var(--muted);">3px</div>
+      <div style="background:var(--paper-soft); border:0.5px solid var(--line); width:90px; height:60px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-family:var(--sans); font-size:12px; color:var(--muted);">8px</div>
+      <div style="background:var(--paper-soft); border:0.5px solid var(--line); width:90px; height:60px; border-radius:12px; display:flex; align-items:center; justify-content:center; font-family:var(--sans); font-size:12px; color:var(--muted);">12px</div>
+      <div style="background:var(--paper-soft); border:0.5px solid var(--line); height:32px; padding:0 16px; border-radius:999px; display:flex; align-items:center; justify-content:center; font-family:var(--sans); font-size:12px; color:var(--muted);">pill</div>
+    </div>
+  </div>
+</section>
+
+<section id="buttons" class="sg-section">
+  <p class="sg-eyebrow">Atom</p>
+  <h2>Buttons</h2>
+  <p class="lede">Three variants. Solid for primary on bands, outline for secondary on white, ghost for use over hero photography.</p>
+
+  <div class="sg-component">
+    <p class="label">Solid &middot; primary action on a band</p>
+    <p class="anatomy">background <code>--teal</code>, border <code>--teal</code> 2px, white text, sans 700, 12&times;28 padding, 8px radius.</p>
+    <div class="sg-demo dark">
+      <a class="btn-solid" href="#">Listen now</a>
+    </div>
+  </div>
+
+  <div class="sg-component">
+    <p class="label">Outline &middot; secondary on white</p>
+    <p class="anatomy">transparent background, <code>--teal</code> 2px border, teal text. Hover fills.</p>
+    <div class="sg-demo">
+      <a class="btn-outline" href="#">Plan a Visit</a>
+      <a class="btn-outline" href="#">Get directions</a>
+      <a class="btn-outline" href="#">Listen now</a>
+    </div>
+  </div>
+
+  <div class="sg-component">
+    <p class="label">Ghost &middot; over hero photography</p>
+    <p class="anatomy">transparent background, white 2px border, white text. Hover inverts to white fill + teal text.</p>
+    <div class="sg-demo photo">
+      <a class="btn-ghost" href="#">Plan a Visit</a>
+      <a class="btn-ghost" href="#">Watch online</a>
+    </div>
+  </div>
+</section>
+
+<section id="inputs" class="sg-section">
+  <p class="sg-eyebrow">Atom</p>
+  <h2>Inputs</h2>
+  <p class="lede">Visible labels above. Never placeholder-only. Helper text below in muted serif.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo column" style="max-width:520px; align-items:stretch;">
+      <label style="display:block; margin-bottom:14px;">
+        <span style="display:block; font-family:var(--sans); font-weight:700; font-size:14px; color:var(--teal); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:6px;">First name</span>
+        <input type="text" style="width:100%; padding:10px 14px; border:1px solid var(--line); font-family:var(--serif); font-size:16px;" />
+        <span style="display:block; font-family:var(--serif); font-size:13px; color:var(--muted); margin-top:4px;">What we'll call you when we email.</span>
+      </label>
+      <label style="display:block; margin-bottom:14px;">
+        <span style="display:block; font-family:var(--sans); font-weight:700; font-size:14px; color:var(--teal); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:6px;">Email</span>
+        <input type="email" value="not-an-email" style="width:100%; padding:10px 14px; border:1px solid #A32D2D; font-family:var(--serif); font-size:16px;" />
+        <span style="display:block; font-family:var(--serif); font-size:13px; color:#A32D2D; margin-top:4px;">We didn't catch that &mdash; please check your email and try again.</span>
+      </label>
+      <label style="display:block;">
+        <span style="display:block; font-family:var(--sans); font-weight:700; font-size:14px; color:var(--teal); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:6px;">Notes</span>
+        <textarea rows="3" style="width:100%; padding:10px 14px; border:1px solid var(--line); font-family:var(--serif); font-size:16px;"></textarea>
+      </label>
+    </div>
+  </div>
+</section>
+
+<section id="badges" class="sg-section">
+  <p class="sg-eyebrow">Atom</p>
+  <h2>Badges</h2>
+  <p class="lede">Small caps label on tinted background. Semantic only.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo">
+      <span style="background:#E1F5EE; color:#04342C; font-family:var(--sans); font-weight:700; font-size:11px; padding:4px 10px; border-radius:999px; letter-spacing:0.08em; text-transform:uppercase;">Success</span>
+      <span style="background:#FAEEDA; color:#412402; font-family:var(--sans); font-weight:700; font-size:11px; padding:4px 10px; border-radius:999px; letter-spacing:0.08em; text-transform:uppercase;">Warning</span>
+      <span style="background:#FCEBEB; color:#501313; font-family:var(--sans); font-weight:700; font-size:11px; padding:4px 10px; border-radius:999px; letter-spacing:0.08em; text-transform:uppercase;">Danger</span>
+      <span style="background:#E6F1FB; color:#042C53; font-family:var(--sans); font-weight:700; font-size:11px; padding:4px 10px; border-radius:999px; letter-spacing:0.08em; text-transform:uppercase;">Info</span>
+    </div>
+  </div>
+</section>
+
+<section id="cards" class="sg-section">
+  <p class="sg-eyebrow">Molecule</p>
+  <h2>Cards</h2>
+  <p class="lede">White background, 0.5px line border, 8px radius, 24px padding. No drop shadow.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo">
+      <div style="background:var(--paper); border:0.5px solid var(--line); border-radius:8px; padding:24px; max-width:300px;">
+        <p style="font-family:var(--sans); font-weight:800; font-size:18px; color:var(--ink); margin:0 0 6px;">Card title</p>
+        <p style="font-family:var(--serif); font-size:15px; color:var(--muted); margin:0 0 12px;">Brief description that gives the card a job. One or two sentences max.</p>
+        <a class="btn-outline" href="#" style="font-size:13px; padding:8px 16px;">Read more</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sermon-card" class="sg-section">
+  <p class="sg-eyebrow">Molecule</p>
+  <h2>Sermon card</h2>
+  <p class="lede">Poster image with runtime badge. Title in sans 600. Scripture in serif italic. Speaker and date in sans 13 muted.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo">
+      <div style="background:var(--paper); border:0.5px solid var(--line); border-radius:8px; overflow:hidden; max-width:320px;">
+        <div style="position:relative; background:#888780; height:180px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:var(--sans); font-size:13px;">poster 16:9
+          <span style="position:absolute; bottom:8px; right:8px; background:rgba(0,0,0,0.7); color:#fff; font-family:var(--sans); font-weight:700; font-size:11px; padding:3px 8px; border-radius:3px;">42 min</span>
+        </div>
+        <div style="padding:14px 16px;">
+          <p style="font-family:var(--sans); font-weight:600; font-size:18px; color:var(--ink); margin:0 0 4px;">Praise</p>
+          <p style="font-family:var(--serif); font-style:italic; font-size:16px; color:var(--muted); margin:0 0 6px;">Isaiah 42:10&ndash;13</p>
+          <p style="font-family:var(--sans); font-size:13px; color:var(--muted); margin:0;">Dr. Brad H. McLean &middot; Jan 18, 2026</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="staff-card" class="sg-section">
+  <p class="sg-eyebrow">Molecule</p>
+  <h2>Staff card</h2>
+  <p class="lede">Square photo. Name in teal sans 800. Role in muted serif italic.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo">
+      <div style="text-align:center; max-width:200px;">
+        <div style="background:#888780; aspect-ratio:1/1; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:var(--sans); font-size:12px;">photo 1:1</div>
+        <p style="font-family:var(--sans); font-weight:800; font-size:18px; color:var(--teal); margin:14px 0 4px;">Dr. Brad H. McLean</p>
+        <p style="font-family:var(--serif); font-style:italic; font-size:14px; color:var(--muted); margin:0;">Pastor</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonial" class="sg-section">
+  <p class="sg-eyebrow">Molecule</p>
+  <h2>Testimonial</h2>
+  <p class="lede">Real member voice. Two sentences. Name and tenure attribution. Centered, max-width 680.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo column" style="text-align:center;">
+      <div style="max-width:680px; margin:0 auto;">
+        <p style="font-family:var(--serif); font-style:italic; color:var(--ink); font-size:22px; line-height:1.5; margin:0 0 16px;">&ldquo;We started visiting when our oldest hit middle school and we needed a real church, not a routine. Six years in, the kids still walk in on their own.&rdquo;</p>
+        <p style="font-family:var(--sans); font-weight:700; color:var(--teal); font-size:13px; letter-spacing:0.16em; text-transform:uppercase; margin:0;">&mdash; [Member name], member since [year]</p>
+      </div>
+    </div>
+    <p class="sg-note">Placeholder text shown for layout. Real testimonials require written consent on file (per Ethan).</p>
+  </div>
+</section>
+
+<section id="this-sunday" class="sg-section">
+  <p class="sg-eyebrow">Molecule</p>
+  <h2>This Sunday band</h2>
+  <p class="lede">Eyebrow band on the homepage. Auto-updated weekly with the upcoming sermon. Already shipped.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo column" style="padding:0;">
+      <section class="this-sunday-band" style="border-bottom:none;">
+        <div class="this-sunday-inner">
+          <p class="this-sunday-eyebrow">This Sunday</p>
+          <p class="this-sunday-title">Praise</p>
+          <p class="this-sunday-meta">Isaiah 42:10&ndash;13 &middot; Dr. Brad H. McLean &middot; January 18, 2026</p>
+          <a class="this-sunday-link" href="#">Listen now &rarr;</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section id="newsletter" class="sg-section">
+  <p class="sg-eyebrow">Molecule</p>
+  <h2>Newsletter signup</h2>
+  <p class="lede">Above-the-footer pattern. H3 + 1-line description + email + button on one row at desktop, stacked at mobile.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo column" style="padding:32px 24px; background:var(--paper-soft);">
+      <p style="font-family:var(--sans); font-weight:800; font-size:22px; color:var(--teal); margin:0 0 6px;">Stay in the loop</p>
+      <p style="font-family:var(--serif); font-size:16px; color:var(--muted); margin:0 0 14px;">A short weekly note on this Sunday's sermon and what's coming up. Unsubscribe anytime.</p>
+      <div style="display:flex; gap:10px; max-width:480px; flex-wrap:wrap;">
+        <input type="email" placeholder="you@example.com" style="flex:1; min-width:220px; padding:10px 14px; border:1px solid var(--line); font-family:var(--serif); font-size:16px;" />
+        <button class="btn-outline" type="button" style="cursor:pointer; background:transparent; font-family:var(--sans);">Subscribe</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bands" class="sg-section">
+  <p class="sg-eyebrow">Organism</p>
+  <h2>Bands</h2>
+  <p class="lede">Full-bleed sections that break up the page. Three variants: light surface, sage accent, deep teal.</p>
+
+  <div class="sg-component">
+    <p class="label">Light surface</p>
+    <div class="sg-demo column" style="padding:0;">
+      <div style="background:var(--paper-soft); padding:32px 24px; text-align:center;">
+        <p style="font-family:var(--sans); font-weight:900; font-size:28px; color:var(--sage); margin:0 0 12px;">Section heading</p>
+        <p style="font-family:var(--serif); font-size:17px; color:var(--ink); margin:0; max-width:520px; margin-left:auto; margin-right:auto;">Body content lives here in PT Serif. Reading rhythm. One short paragraph.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sg-component">
+    <p class="label">Sage accent</p>
+    <div class="sg-demo column" style="padding:0;">
+      <div style="background:var(--sage); color:#fff; padding:32px 24px; text-align:center;">
+        <p style="font-family:var(--sans); font-weight:700; font-size:13px; letter-spacing:0.18em; text-transform:uppercase; color:rgba(255,255,255,0.85); margin:0 0 8px;">Latest sermon</p>
+        <p style="font-family:var(--sans); font-weight:900; font-size:36px; color:#fff; margin:0 0 6px;">Praise</p>
+        <p style="font-family:var(--serif); font-size:15px; color:#fff; opacity:0.9; margin:0;">Isaiah 42:10&ndash;13</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sg-component">
+    <p class="label">Deep teal</p>
+    <div class="sg-demo column" style="padding:0;">
+      <div style="background:var(--teal); color:#fff; padding:32px 24px; text-align:center;">
+        <p style="font-family:var(--sans); font-weight:900; font-size:24px; color:#fff; margin:0;">Footer or feature band</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tile-row" class="sg-section">
+  <p class="sg-eyebrow">Organism</p>
+  <h2>Tile row</h2>
+  <p class="lede">Three full-bleed image cards. Overlay labels in white sans 900 caps. Homepage only.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo column" style="padding:0;">
+      <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:0;">
+        <a href="#" style="background:#888780; height:180px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:var(--sans); font-weight:900; font-size:24px; text-transform:uppercase; letter-spacing:0.04em; text-decoration:none;">Small Groups</a>
+        <a href="#" style="background:#5F5E5A; height:180px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:var(--sans); font-weight:900; font-size:24px; text-transform:uppercase; letter-spacing:0.04em; text-decoration:none;">Children</a>
+        <a href="#" style="background:#444441; height:180px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:var(--sans); font-weight:900; font-size:24px; text-transform:uppercase; letter-spacing:0.04em; text-decoration:none;">Students</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="header" class="sg-section">
+  <p class="sg-eyebrow">Organism</p>
+  <h2>Header</h2>
+  <p class="lede">Two states. Transparent over hero on landing pages. Sticky white on content pages and after scroll.</p>
+
+  <div class="sg-component">
+    <p class="label">Sticky white &middot; content pages</p>
+    <p class="anatomy">Logo left. 5 nav items center-right. Search icon. Hamburger replaces nav at &le;800px.</p>
+    <div class="sg-demo column" style="padding:0;">
+      <div style="background:var(--paper); border-bottom:0.5px solid var(--line); padding:14px 24px; display:flex; align-items:center; justify-content:space-between;">
+        <span style="font-family:var(--sans); font-weight:800; font-size:14px; letter-spacing:0.05em; color:var(--ink);">FIRST BAPTIST</span>
+        <span style="font-family:var(--sans); font-weight:700; font-size:13px; color:var(--ink); letter-spacing:0.07em;">DISCOVER &middot; CONNECT &middot; GROW &middot; SERVE &middot; KIDS ACADEMY</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sg-component">
+    <p class="label">Transparent over hero</p>
+    <p class="anatomy">White text on photo. Auto-converts to sticky white when user scrolls past the hero.</p>
+    <div class="sg-demo column" style="padding:0;">
+      <div style="background:linear-gradient(180deg, rgba(0,0,0,0.25), rgba(0,0,0,0.45)), #888780; padding:14px 24px; display:flex; align-items:center; justify-content:space-between; color:#fff;">
+        <span style="font-family:var(--sans); font-weight:800; font-size:14px; letter-spacing:0.05em;">FIRST BAPTIST</span>
+        <span style="font-family:var(--sans); font-weight:700; font-size:13px; letter-spacing:0.07em;">DISCOVER &middot; CONNECT &middot; GROW &middot; SERVE &middot; KIDS ACADEMY</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="footer" class="sg-section">
+  <p class="sg-eyebrow">Organism</p>
+  <h2>Footer</h2>
+  <p class="lede">Deep teal. Two ghost CTAs at top (Events / Giving). Three columns: address, hours, social. Copyright bottom.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo column" style="padding:0;">
+      <footer class="site-footer" style="margin:0;">
+        <div class="ftr-cta">
+          <a class="btn-ghost" href="#">Events</a>
+          <a class="btn-ghost" href="#">Giving</a>
+        </div>
+        <div class="ftr-cols">
+          <div>
+            <h4>First Baptist Church</h4>
+            230 S Guenther Ave<br/>
+            New Braunfels, Texas 78130<br/>
+            830-625-9124<br/>
+            firstbaptist@fbcnb.org
+          </div>
+          <div>
+            <h4>Sunday Mornings</h4>
+            9:30 &amp; 11:00 - Worship<br/>
+            9:30 - Small Groups
+          </div>
+          <div>
+            <h4>Connect</h4>
+            Facebook &middot; Instagram &middot; YouTube
+          </div>
+        </div>
+        <div class="copyright">
+          &copy; First Baptist Church New Braunfels &middot; Static preview
+        </div>
+      </footer>
+    </div>
+  </div>
+</section>
+
+<section id="mobile-bar" class="sg-section">
+  <p class="sg-eyebrow">Organism</p>
+  <h2>Mobile action bar</h2>
+  <p class="lede">Fixed-bottom on phones (&le;800px). Three actions: Plan a Visit, Watch, Give.</p>
+
+  <div class="sg-component">
+    <div class="sg-demo column" style="padding:0;">
+      <div style="display:flex; background:var(--teal); max-width:380px; margin:0 auto;">
+        <a href="#" style="flex:1; text-align:center; padding:14px 6px; color:#fff; text-decoration:none; font-family:var(--sans); font-weight:700; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; border-right:1px solid rgba(255,255,255,0.18);">Plan a Visit</a>
+        <a href="#" style="flex:1; text-align:center; padding:14px 6px; color:#fff; text-decoration:none; font-family:var(--sans); font-weight:700; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; border-right:1px solid rgba(255,255,255,0.18);">Watch</a>
+        <a href="#" style="flex:1; text-align:center; padding:14px 6px; color:#fff; text-decoration:none; font-family:var(--sans); font-weight:700; font-size:12px; letter-spacing:0.06em; text-transform:uppercase;">Give</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FBCNB-NEWSLETTER -->
+<section class="newsletter-band" aria-label="Newsletter signup">
+  <div class="newsletter-inner">
+    <h2>Stay in the loop</h2>
+    <p class="lede">A short weekly note on this Sunday's sermon and what's coming up.</p>
+    <form class="newsletter-form" action="mailto:firstbaptist@fbcnb.org" method="post" enctype="text/plain">
+      <label>
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="newsletter-fineprint">We'll only email about church updates. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="ftr-cta">
+    <a class="btn-ghost" href="events.html">Events</a>
+    <a class="btn-ghost" href="give.html">Giving</a>
+  </div>
+  <div class="ftr-cols">
+    <div>
+      <h4>First Baptist Church</h4>
+      230 S Guenther Ave<br/>
+      New Braunfels, Texas 78130<br/>
+      830-625-9124<br/>
+      <a href="mailto:firstbaptist@fbcnb.org">firstbaptist@fbcnb.org</a>
+    </div>
+    <div>
+      <h4>Sunday Mornings</h4>
+      9:30 &amp; 11:00 - Worship<br/>
+      9:30 - Small Groups
+    </div>
+    <div>
+      <h4>Connect</h4>
+      Facebook &middot; Instagram &middot; YouTube<br/>
+      <a href="connect.html">Connect Card</a><br/>
+      <a href="forms.html">Prayer Request</a>
+    </div>
+  </div>
+  <div class="copyright">
+    Internal styleguide &middot; not indexed &middot; pair with phase-2-visual-system.md.
+  </div>
+</footer>
+
+<!-- FBCNB-MOBILEBAR -->
+<nav class="mobile-action-bar" aria-label="Mobile quick actions">
+  <a href="plan-your-visit.html">Plan a Visit</a>
+  <a href="sermons.html">Watch</a>
+  <a href="give.html">Give</a>
+</nav>
+
+<!-- FBCNB-MOBILE-JS -->
+<script>
+(function() {
+  document.querySelectorAll('.site-nav a').forEach(function(a) {
+    a.addEventListener('click', function() {
+      var h = a.closest('.site-header');
+      if (h) h.classList.remove('menu-open');
+    });
+  });
+})();
+</script>
+</body>
+</html>

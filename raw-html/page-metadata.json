@@ -1,0 +1,171 @@
+{
+  "_note": "Per-page structured metadata captured from the live site. The site's privacy filter blocked raw HTML dumps, so this is the next best fidelity: titles, meta descriptions, and heading outlines.",
+  "captured": "2026-04-29",
+  "pages": {
+    "/": {
+      "title": "First Baptist Church New Braunfels",
+      "description": "First Baptist Church of New Braunfels is a Southern Baptist Church that cooperates with the Southern Baptist of Texas Convention and Bluebonnet Baptist Association.",
+      "h2": ["Our purpose: To glorify God.", "Our mission: Lead people to Jesus.", "Praise"],
+      "h3_repeated": ["Leading People to Jesus."],
+      "image_count_on_page": 10
+    },
+    "/discover/": {
+      "title": "Discover | First Baptist Church New Braunfels",
+      "h_outline": ["Discover", "Children", "Students", "Adults", "Seniors"],
+      "image_count_on_page": 2
+    },
+    "/god/": {
+      "title": "God | First Baptist Church New Braunfels",
+      "h_outline": ["Why God?", "Because of Who God is", "Because of What we need", "Because of What God has done"],
+      "image_count_on_page": 2
+    },
+    "/visit/": {
+      "title": "Visit | First Baptist Church New Braunfels",
+      "h_outline": ["SUNDAY MORNINGS", "LOCATION", "PARKING & DROP OFF", "WHAT TO EXPECT (FAQ)"],
+      "image_count_on_page": 2
+    },
+    "/beliefs/": {
+      "title": "Beliefs | First Baptist Church New Braunfels",
+      "h_outline": ["Our Purpose", "Our Mission", "WHAT WE BELIEVE (18 BFM2000 sections)"],
+      "image_count_on_page": 2
+    },
+    "/staff/": {
+      "title": "Staff | First Baptist Church New Braunfels",
+      "h_outline": ["11 staff members with bios"],
+      "image_count_on_page": 13
+    },
+    "/connect/": {
+      "title": "Connect | First Baptist Church New Braunfels",
+      "h_outline": ["Connect", "Connect Card", "Membership", "Prayer Request"],
+      "image_count_on_page": 2
+    },
+    "/children/": {
+      "title": "Children | First Baptist Church New Braunfels",
+      "h_outline": ["Welcome", "Weekly Activities", "Sunday Mornings", "Family Adventure Club", "Kids Academy", "Special Events", "Parenting Resources"],
+      "image_count_on_page": 2
+    },
+    "/students/": {
+      "title": "Students | First Baptist Church New Braunfels",
+      "h_outline": ["Welcome", "Sunday Small Groups", "Wednesday Nights", "Ignite Night", "Disciple Night", "Resources", "Special Events"],
+      "image_count_on_page": 5
+    },
+    "/adults/": {
+      "title": "Adults | First Baptist Church New Braunfels",
+      "h_outline": ["Find Your Place", "Adults", "Men", "Women", "Monthly Dinner/Lunch at Rudy's BBQ"],
+      "image_count_on_page": 2
+    },
+    "/seniors/": {
+      "title": "Seniors | First Baptist Church New Braunfels",
+      "h_outline": ["Reaching all Generations", "Senior Adult Activities", "Hymn Sing", "Senior Adult Luncheon", "SonShine Singers", "Handchimes", "Senior Adult Orchestra", "Senior Adult Men's Breakfast"],
+      "image_count_on_page": 1
+    },
+    "/youngadults/": {
+      "title": "Young Adults | First Baptist Church New Braunfels",
+      "h_outline": ["Single Adults Ages 18-30", "Sunday Morning Bible Study", "Sunday Lunch", "Friday Fellowships", "Saturday Fellowships"],
+      "image_count_on_page": 2
+    },
+    "/grow/": {
+      "title": "Grow | First Baptist Church New Braunfels",
+      "h_outline": ["Grow"],
+      "image_count_on_page": 2
+    },
+    "/grow/sermons/": {
+      "title": "Sermons | First Baptist Church New Braunfels",
+      "h_outline": ["Latest sermon", "Filters: by date / speaker", "Paginated archive (29 pages)"],
+      "image_count_on_page": 1
+    },
+    "/blog/": {
+      "title": "Blog | First Baptist Church New Braunfels",
+      "h_outline": ["Filters: by date / author", "Recent posts (paginated, 2 pages)"],
+      "image_count_on_page": 6
+    },
+    "/serve/": {
+      "title": "Serve | First Baptist Church New Braunfels",
+      "h_outline": ["Serve", "Serve the Church", "Serve the Community", "Serve the World"],
+      "image_count_on_page": 2
+    },
+    "/serve/church/": {
+      "title": "Church | First Baptist Church New Braunfels",
+      "h_outline": ["22+ ministries: Admin, Baptism, Bereavement, Bus, Children's, Clothing, Discover First Host, Flower, Friday Prayer, First Impressions, Kitchen, Landa Park Prayer, Library, Lord's Supper, Men's, Mowing, Pew Supplies, Safety, Senior Adult Men's Breakfast, Senior Adult, Photography & Social Media, Student Leaders, Tech/AV, Women's Ministry Support, Worship"],
+      "image_count_on_page": 2
+    },
+    "/serve/community/": {
+      "title": "Community | First Baptist Church New Braunfels",
+      "h_outline": ["Blue Heart", "Bluebonnet Baptist Association", "Carl Schurz Elementary", "Laurel Plaza", "NAMB", "Options for Life", "Restoring Hope Boutique", "Senior Living", "S.O.S. Food Bank", "SBTC", "Texas Baptist Men", "Texas State University BSM"],
+      "image_count_on_page": 3
+    },
+    "/serve/world/": {
+      "title": "World | First Baptist Church New Braunfels",
+      "h_outline": ["IMB", "Wales", "Germany", "Operation Christmas Child"],
+      "image_count_on_page": 2
+    },
+    "/give/": {
+      "title": "Give | First Baptist Church New Braunfels",
+      "h_outline": ["Financial Stewardship", "Donations", "Cash or Check", "Online", "Disclosure Statement"],
+      "image_count_on_page": 2
+    },
+    "/resources/": {
+      "title": "Resources | First Baptist Church New Braunfels",
+      "h_outline": ["Apps", "Recommended Books (by topic)", "Bible Reading Plans", "Websites"],
+      "image_count_on_page": 2
+    },
+    "/kidsacademy/": {
+      "title": "Kids Academy | First Baptist Church New Braunfels",
+      "h_outline": ["Location", "Why We're Here", "Description", "Special Needs", "2026-2027 School Year", "Tuition", "Schedule", "Important Dates", "School Holidays", "2025-2026 Calendar"],
+      "image_count_on_page": 2
+    },
+    "/discoverfirst/": {
+      "title": "Membership | First Baptist Church New Braunfels",
+      "h_outline": ["Welcome", "Membership", "Discover First", "5 Sessions"],
+      "image_count_on_page": 1
+    },
+    "/griefshare/": {
+      "title": "GriefShare | First Baptist Church New Braunfels",
+      "h_outline": ["GriefShare", "How GriefShare has helped others", "FAQ accordion"],
+      "image_count_on_page": 2
+    },
+    "/smallgroups/": {
+      "title": "Small Groups | First Baptist Church New Braunfels",
+      "h_outline": ["Filterable directory of currently-running groups (CMS-driven)"],
+      "image_count_on_page": 18
+    },
+    "/athletics/": {
+      "title": "Athletics | First Baptist Church New Braunfels",
+      "h_outline": ["TEST stub page"],
+      "image_count_on_page": 1,
+      "stale": true
+    },
+    "/christmas/": {
+      "title": "Christmas | First Baptist Church New Braunfels",
+      "h_outline": ["Wassailfest Sing-Along (17 carols)", "Christmas Events", "Christmas Eve", "Special Schedule", "Holiday Schedule", "Regular Sunday Schedule"],
+      "image_count_on_page": 3
+    },
+    "/elders/": {
+      "title": "Elders | First Baptist Church New Braunfels",
+      "h_outline": ["Elders", "4-stage Elder Application Process"],
+      "image_count_on_page": 1
+    },
+    "/building/": {
+      "title": "For Generations To Come | First Baptist Church New Braunfels",
+      "h_outline": ["For Generations To Come", "Vimeo embed", "Donate to Building Fund"],
+      "image_count_on_page": 1
+    },
+    "/forms/": {
+      "title": "Forms | First Baptist Church New Braunfels",
+      "h_outline": ["Prayer Request", "Church Center App", "Church Business forms", "Children & Student Ministry forms"],
+      "image_count_on_page": 1
+    },
+    "/sermon/praise/": {
+      "title": "Praise | Sermons | First Baptist Church New Braunfels",
+      "h_outline": ["Sermon detail (Praise / Isaiah 42:10-13 / Dr. Brad H. McLean / 2026-01-18)"],
+      "image_count_on_page": 1,
+      "note": "Single-sermon detail template — pattern for all /sermon/<slug>/ URLs"
+    },
+    "/events/": {
+      "title": "Events | First Baptist Church New Braunfels",
+      "h_outline": ["Featured Events", "Calendar by month (recurring + one-time)"],
+      "size_chars": 181641,
+      "note": "Calendar listing — too large for full text capture; recommend feed-driven page on rebuild"
+    }
+  }
+}

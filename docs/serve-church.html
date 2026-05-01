@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Serve the Church | FBCNB</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<!-- FBCNB-SCHEMA -->
+<!--
+  Canonical JSON-LD for fbcnb.org. Single source of truth.
+  When updating: edit ONLY this file, then run ../site/inject-schema.ps1
+  to propagate. Both build.py and build.ps1 also embed this verbatim.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Church", "LocalBusiness"],
+      "@id": "https://fbcnb.org/#church",
+      "name": "First Baptist Church New Braunfels",
+      "alternateName": "FBCNB",
+      "url": "https://fbcnb.org/",
+      "logo": "https://fbcnb.org/_img/church-logo.svg",
+      "image": "https://fbcnb.org/_img/church-logo.svg",
+      "description": "First Baptist Church of New Braunfels is a Southern Baptist Church that cooperates with the Southern Baptist of Texas Convention and Bluebonnet Baptist Association.",
+      "telephone": "+1-830-625-9124",
+      "email": "firstbaptist@fbcnb.org",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "230 S Guenther Ave",
+        "addressLocality": "New Braunfels",
+        "addressRegion": "TX",
+        "postalCode": "78130",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.7030,
+        "longitude": -98.1245
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "12:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/fbcnb",
+        "https://www.instagram.com/fbcnb",
+        "https://www.youtube.com/@fbcnb"
+      ],
+      "department": [
+        { "@type": "Organization", "name": "First Baptist Kids Academy", "url": "https://fbcnb.org/kidsacademy/" }
+      ]
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-930",
+      "name": "Sunday Worship Service (9:30 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "09:30",
+        "endTime": "10:45"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with congregational singing led by praise team, band, and choir; expositional preaching; prayer and Scripture reading. Small Groups for all ages also at 9:30 AM."
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-1100",
+      "name": "Sunday Worship Service (11:00 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "11:00",
+        "endTime": "12:15"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with ASL interpretation at the front-left of the Sanctuary. Nursery available for infants through 4-year-olds.",
+      "accessibilityFeature": ["signLanguage"]
+    }
+  ]
+}
+</script>
+<!-- /FBCNB-SCHEMA -->
+
+</head>
+<body>
+<header class="site-header over-hero">
+  <div class="inner">
+    <a class="brand-mark" href="index.html">
+      <svg class="brand-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="3"  y="2"  width="14" height="14" fill="currentColor"/>
+  <rect x="23" y="2"  width="14" height="14" fill="currentColor"/>
+  <rect x="3"  y="22" width="14" height="14" fill="currentColor"/>
+  <rect x="23" y="22" width="14" height="14" fill="currentColor"/>
+  <rect x="18" y="14" width="4"  height="12" fill="currentColor"/>
+</svg>
+      <span class="brand-text">FIRST BAPTIST<span class="sub">NEW BRAUNFELS</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="discover.html">DISCOVER</a>
+      <a href="connect.html">CONNECT</a>
+      <a href="grow.html">GROW</a>
+      <a href="serve.html">SERVE</a>
+      <a href="kidsacademy.html">KIDS ACADEMY</a>
+      <span class="search-icon" aria-hidden="true"></span>
+      <!-- FBCNB-HAMBURGER -->
+      <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" onclick="var h=this.closest('.site-header'); h.classList.toggle('menu-open'); this.setAttribute('aria-expanded', h.classList.contains('menu-open'));">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+<section class="hero" style="background-image: url("images/servechurchheader.jpg");">
+  <div class="hero-inner">
+    <h1>SERVE THE CHURCH</h1>
+  </div>
+</section>
+<div class="notice">Static preview clone &mdash; live site at <a href="https://fbcnb.org" target="_blank" rel="noopener">fbcnb.org</a></div>
+<article><p>Top-of-page resources:</p>
+<ul>
+<li>Spiritual Gifts Info</li>
+<li>S.H.A.P.E. Test</li>
+</ul>
+<h2>Administration Support Team</h2>
+<blockquote>
+<p>"But everything should be done properly and in an orderly manner" (1 Corinthians 14:40).</p>
+</blockquote>
+<p>We strive to steward with excellence the resources entrusted to us (spiritual, human, material, financial, etc.), in order to fulfill with utmost integrity our mission of Leading People to Jesus. Whether staff or volunteer, our administrative servant-leaders "administer" the organizational, operational, and logistic support behind ministry.</p>
+<p>Areas: Church Office Operations, Facilities, Personnel, Finances, Policies, Other (insurance, risk management, utilities, legal requirements, cyber and physical security, and more).</p>
+<p>Contact: Ilona Pope — volunteercor@fbcnb.org</p>
+<h2>Baptism Team</h2>
+<p>Join the team of men and women who assist those being baptized, launder towels at home, and return them to the church. Contact: Church Office (830) 625-9124 — firstbaptist@fbcnb.org</p>
+<h2>Bereavement Team</h2>
+<p>Minister to families after the death/funeral of their loved one. Provide food and assist with checking up on them in the months that follow. Serve by coordinating volunteers, contributing food, delivering, follow-up, and more. Contact: Roy Daves (830) 237-5415</p>
+<h2>Bus Ministry</h2>
+<p>Help homebound members worship in-person with their church family. Pick them up in church vehicles for 9:30 small groups and 11:00 worship, and take them home afterward. Start time and route schedule will vary based on the pickup list, coordinated by Gib Watt. Current team members are serving one Sunday a month. Contact: Gib Watt (830) 481-3214 — gwatt0524@yahoo.com</p>
+<h2>Children's Ministry</h2>
+<p>If you have a heart for children and love working with them, we have a place for you! You can serve on Sundays, Wednesdays, and for special events! Background check and interview required. Contact: Pastor Doug Dunnavant (830) 625-9124 — dougd@fbcnb.org</p>
+<h2>Clothing Ministry</h2>
+<p>First Baptist's Restoring Hope Boutique provides used clothing at no charge to members of the community who are in need. The team meets Tuesdays &amp; Thursdays from 9:00-11:00 AM to process donations and meet with visitors. Team members are intentional to encourage and share God's love with visitors. Located at 271 S. Santa Clara Ave, New Braunfels, TX 78130. All items should be clean and free of stains, tears, and logos. Contact: (830) 625-9124 — firstbaptist@fbcnb.org</p>
+<h2>Discover First Host Team</h2>
+<p>Join our team of hosts for our introduction and membership class. Bake goodies, make coffee, chat with new guests, monitor registration, and be a smiling face. This happens from 10:30-11:05 AM on Sunday mornings. Contact: MeChelle Cavanaugh 210-355-7070 — mechellecavanaugh@gmail.com</p>
+<h2>Flower Ministry</h2>
+<p>Arrange small bouquets of flowers to give homebound members as they visit them in their homes, nursing homes, and assisted living facilities. Arrive Mondays at 10:00 to arrange the flowers. Members of the team take turns buying about $20 of flowers (every 6-8 weeks; not a requirement). Go together on congregational care visits until around 1:00, and then grab lunch together. Contact: Pam Jowers (903) 241-2058 — jowersjp@yahoo.com</p>
+<h2>Friday Prayer Team</h2>
+<p>Meet from 1:00-2:00 PM in the Sanctuary each Friday to pray for salvation of the lost, for community outreach, and for our church. Contact: Roy Daves (830) 237-5415 — roy@fbcnb.org</p>
+<h2>First Impressions Team</h2>
+<p>Help guide and direct parking on Sunday mornings. This includes setting up and storing directional flag signs. Serve at least once a month for the 9:30 and/or 11:00 service. Model biblical community, and ensure guests feel welcome and invited into the First Baptist community. Greet guests in the parking lot or at the door or the Welcome Center, help them find their way, offer first-time guests a gift, and gather guest info to help them connect further. Serve one Sunday a month or more. Contact: Ilona Pope — volunteer@fbcnb.org</p>
+<h2>Kitchen Team</h2>
+<p><em>Wednesday Suppers are temporarily on hold.</em></p>
+<p><strong>Helpers:</strong> Once Wednesday Suppers resume, every Wednesday afternoon and evening, our Kitchen Team helps prepare and serve Wednesday Supper. We need help with food prep, cooking, serving, cleaning, and dishwashing. Sign up below for your preferred time slot. You can work as little or as much as you'd like.</p>
+<p><strong>Substitute Lead Cooks:</strong> You can also join the team of Substitute Lead Cooks who can cover for the Lead Cook as needed. The Lead Cook covers all the planning and shopping. Subs would prep at the church on Tuesday from noon-3ish and arrive at noon on Wednesdays to begin cooking. Roughly eight hours of cooking for the week you'd sub.</p>
+<p>Volunteer Coordinator: Ilona Pope — volunteer@fbcnb.org</p>
+<h2>Landa Park Prayer Team</h2>
+<p>On the first Monday of each month, we meet at the Founders Oak in Landa Park at 11AM. Come join us in praying for revival in our nation, our state, our city, and ourselves. Pray for the entire hour, or drop in for a few minutes on your lunch break. Contact: Barry Bechtold (210) 842-9425 — jbbarry_99@yahoo.com</p>
+<h2>Library</h2>
+<p>Help process new materials and assist members with checkout and returns. The library is open Wednesday mornings from 8:00-11:30 and Sunday mornings from 8:45-9:30. Processing takes place Wednesday mornings. Contact: Jim Fielder (512) 757-6641 — jcfield45@gmail.com</p>
+<h2>Lord's Supper</h2>
+<p>Prepare crackers and juice for the Lord's Supper. Gather and discard cups and wash serving trays afterward. The team typically serves one Sunday every two months. Contact: Rey Escobedo 830-708-0613 — nbescobedo@yahoo.com</p>
+<h2>Men's Ministry Team</h2>
+<p>This team's focus is "Leading Men to Jesus," building Godly men who love the Lord and walk in a way that gives glory to Jesus, and helping men engage as Christian leaders in their family and workplace. Lead a Bible study, help plan events/activities, or serve as ministry projects arise. Contact: Lee Byrd (830) 237-1499 — byrdman81@msn.com</p>
+<h2>Mowing Ministry</h2>
+<p>FBCNB Facility Director, L.J. Husemann, and volunteer Isaiah Peppin will be coordinating and leading weekly lawncare for the church for Saturday mornings at 8:30, including mowing, edging, weed-eating, blowing, and occasional hedge-trimming. The more volunteers we have, the less frequently each will be scheduled. CTA: Join the Team</p>
+<h2>Pew Supplies Team</h2>
+<p>Our pew team helps keep our pews clean, tidy, and up to date with pens, envelopes, and Connect Cards. They typically come once a month to refresh and restock the pews. Contact: Ruth Ann Stewts (409) 960-1082 — rstewts@gmail.com</p>
+<h2>Safety Team</h2>
+<p>Our safety team takes protecting our congregation very seriously. This team trains at least once a month and has a very structured plan for protecting our building and people. If you're interested in serving on the Safety Team, please contact the church office, and they will pass your information and inquiry along to the team. Contact: Church Office (830) 625-9124 — firstbaptist@fbcnb.org</p>
+<h2>Senior Adult Men's Breakfast Team</h2>
+<p>Senior adult men (ages 55+) meet in the Gym for breakfast, fellowship, devotional, and prayer from 7:00-8:00 AM on the first Thursday of every month (Sept-May). Join the team that helps between 6:00 and 8:30 AM to set up tables and chairs and cooks the biscuits, eggs, sausage, and gravy in the church kitchen, and reset afterward. Contact: Jim Fielder (512) 757-6641 — jcfield45@gmail.com</p>
+<h2>Senior Adult Ministry Team</h2>
+<p>This team's focus is to help support our vibrant Senior Adult Ministry. They work hard to keep things active and focused on the Lord! Contact: Donna Crawford (903) 649-0160</p>
+<h2>Photography &amp; Social Media</h2>
+<p>God is moving at FBCNB. We need your help to capture that magic and share it with others. We strive for a very active presence on Facebook, Instagram, and YouTube and are always on the lookout for great content. As a part of this team, you can be a digital missionary by helping to source content from the comfort of your own home! Listen to sermons to find video clips, take pictures at our various events, or comment/like/share church posts. This is an exciting and growing team. You do not have to be a social media expert. If you want to learn and be a part of something great, this team is for you.</p>
+<ul>
+<li><strong>Photos &amp; Videos:</strong> Use your smartphone or our cameras to capture FBCNB through your eyes and share your photos and/or videos with our staff. Our staff will coach you and coordinate the team effort.</li>
+<li><strong>Social Media:</strong> Help us engage with others in our community and far beyond. Follow us on Facebook, Instagram, and YouTube @fbcnb. Like, comment, and share our content to minister to and invite others. You can also help us create more content.</li>
+</ul>
+<p>Contact: Jennifer Vaughan (830) 625-9124 — jennifer@fbcnb.org</p>
+<h2>Student Leaders Team</h2>
+<p>We're always looking for motivated leaders to disciple our students. We need small group leaders and leaders who can commit to discipling on Sunday mornings and/or Wednesday evenings. We do require a background check and interview in order to find the best fit for you. Contact: Family Pastor Doug Dunnavant (830) 625-9124 — dougd@fbcnb.org</p>
+<h2>Tech/AV Team</h2>
+<p>Our tech team is always looking for either those with experience or those willing to learn the sound board, the lights, the slides and/or the video streaming and capturing. Contact: Daniel Pearson — techdirector@fbcnb.org</p>
+<h2>Women's Ministry Support Team</h2>
+<p>This team's focus is to create deep, meaningful connections and to provide solid Bible studies for the women of the church. If you have a passion for planning Bible studies, retreats, or fellowships in order to help women connect, then this team is for you. Contact: MeChelle Cavanaugh (210) 355-7070 — mechellecavanaugh@gmail.com</p>
+<h2>Worship Team</h2>
+<p>Worship services at First Baptist are planned to be authentic in content and expression, driven by truth revealed through scripture, and focused on bringing people into an intimate encounter with the Living God. Style and form may move with the times, but true corporate worship will always be anchored in and driven by Spirit and Truth.</p>
+<p>Music at First Baptist is congregational, led by a combination of choir, vocal team, praise band, rhythm section, and orchestra, covering a blend of beloved hymns and contemporary worship songs. The face of worship may vary any given week as multiple generations pour out praise to God and proclaim truth to one another. Our God is worshipped across the globe in languages and styles we may never understand. He is not confined. The same God who masterfully crafts each unique individual also delights to be diversely and creatively worshiped. There's a unique, God-inspired and -created place for you in worship with First Baptist New Braunfels. Come, discover, grow, and touch eternity as we worship Him together.</p>
+<p>If you have any questions or are interested in serving in any of the following capacities, please contact Pastor James at james@fbcnb.org.</p>
+<h3>Sanctuary Choir*</h3>
+<p>*Currently on summer break. Resumes August 27th.</p>
+<p>The Sanctuary Choir rehearses every Wednesday at 7:00 PM in the Sanctuary and teams up with the praise band to lead worship on Sunday mornings. Rehearsal is more than notes and rhythms. It's an opportunity to worship and draw near to God together! Under the direction of Worship Pastor, James Passman, the choir prepares a wide variety of music to include hymn arrangements, choral classics, and adaptations of modern worship choruses. The Sanctuary Choir is a non-auditioned group open to all who want to come and sing. A love for the Lord and a love for music are the only two requirements.</p>
+<h3>Platform Singers</h3>
+<p>Platform singers are interviewed and auditioned choir members. This role requires additional leadership and commitment.</p>
+<h3>Instrumentalists</h3>
+<p>Whether through drums, percussion, guitars, brass, winds, or strings, instrumental ministry is a substantial way to live out Psalm 150. If you feel called to serve through music, we would love to get acquainted! We're always looking for opportunities to incorporate a variety of instruments for the glory of God.</p>
+<p>Contact: James Passman (830) 625-9124 — james@fbcnb.org</p></article>
+<!-- FBCNB-NEWSLETTER -->
+<section class="newsletter-band" aria-label="Newsletter signup">
+  <div class="newsletter-inner">
+    <h2>Stay in the loop</h2>
+    <p class="lede">A short weekly note on this Sunday's sermon and what's coming up.</p>
+    <form class="newsletter-form" action="mailto:firstbaptist@fbcnb.org" method="post" enctype="text/plain">
+      <label>
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="newsletter-fineprint">We'll only email about church updates. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="ftr-cta">
+    <a class="btn-ghost" href="events.html">Events</a>
+    <a class="btn-ghost" href="give.html">Giving</a>
+  </div>
+  <div class="ftr-cols">
+    <div>
+      <h4>First Baptist Church</h4>
+      230 S Guenther Ave<br/>
+      New Braunfels, Texas 78130<br/>
+      830-625-9124<br/>
+      <a href="mailto:firstbaptist@fbcnb.org">firstbaptist@fbcnb.org</a>
+    </div>
+    <div>
+      <h4>Sunday Mornings</h4>
+      9:30 &amp; 11:00 - Worship<br/>
+      9:30 - Small Groups
+    </div>
+    <div>
+      <h4>Connect</h4>
+      Facebook &middot; Instagram &middot; YouTube<br/>
+      <a href="connect.html">Connect Card</a><br/>
+      <a href="forms.html">Prayer Request</a>
+    </div>
+  </div>
+  <div class="copyright">
+    Static preview rebuilt from fbcnb.org content. Original site &copy; First Baptist Church New Braunfels.
+  </div>
+</footer>
+
+<!-- FBCNB-MOBILEBAR -->
+<nav class="mobile-action-bar" aria-label="Mobile quick actions">
+  <a href="plan-your-visit.html">Plan a Visit</a>
+  <a href="sermons.html">Watch</a>
+  <a href="give.html">Give</a>
+</nav>
+
+<!-- FBCNB-MOBILE-JS -->
+<script>
+(function() {
+  document.querySelectorAll('.site-nav a').forEach(function(a) {
+    a.addEventListener('click', function() {
+      var h = a.closest('.site-header');
+      if (h) h.classList.remove('menu-open');
+    });
+  });
+})();
+</script>
+</body>
+</html>

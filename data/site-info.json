@@ -1,0 +1,58 @@
+{
+  "name": "First Baptist Church New Braunfels",
+  "abbreviation": "FBCNB",
+  "tagline": "Leading People to Jesus.",
+  "purpose": "To glorify God.",
+  "mission": "Lead people to Jesus.",
+  "url": "https://fbcnb.org",
+  "denomination": "Southern Baptist",
+  "affiliations": [
+    "Southern Baptist Convention (SBC)",
+    "Southern Baptists of Texas Convention (SBTC)",
+    "Bluebonnet Baptist Association (BBA)"
+  ],
+  "address": {
+    "street": "230 S. Guenther Ave.",
+    "mailing": "733 Cross St.",
+    "city": "New Braunfels",
+    "state": "TX",
+    "zip": "78130",
+    "neighborhood": "historic downtown New Braunfels",
+    "landmarks": ["McKenna Children's Museum", "Granzin Bar-B-Q"]
+  },
+  "phone": "(830) 625-9124",
+  "general_email": "firstbaptist@fbcnb.org",
+  "service_times": {
+    "small_groups": "9:30 AM Sundays",
+    "worship": ["9:30 AM", "11:00 AM"],
+    "deaf_interpretation": "11:00 AM service (front-left of Sanctuary)",
+    "livestream_status": "currently unavailable; videos posted within a couple days at /grow/sermons/"
+  },
+  "kids_academy": {
+    "address": "290 S Guenther Ave (Children's Entrance)",
+    "ages": "3 months through 6th grade",
+    "schedule": ["Mon/Wed sessions", "Tue/Thu sessions"],
+    "director": "Lesli Pearson",
+    "registration_opens_2026_27": "2026-02-16"
+  },
+  "restoring_hope_boutique": {
+    "address": "271 S. Santa Clara Ave., New Braunfels, TX 78130",
+    "hours": "Tue & Thu, 9:00–11:00 AM"
+  },
+  "social_media": {
+    "facebook": "https://www.facebook.com/fbcnb",
+    "instagram": "@fbcnb",
+    "youtube": "@fbcnb",
+    "students_facebook": "https://www.facebook.com/fbcnbstudents",
+    "students_instagram": "https://www.instagram.com/fbcnbstudents/"
+  },
+  "tax_status": "501(c)(3) — federally tax exempt",
+  "governance": "Transitioning to elder-led, congregation-ruled (approved October ~2024). Bylaws updated; elder application/search in progress.",
+  "tech_stack_observed": {
+    "cms": "Monk Platform (monkplatform.com)",
+    "image_cdn": "cdn.monkplatform.com (proxy → s3.amazonaws.com/media.fbcnb.org)",
+    "design_system_page": "/design-system/ (internal)",
+    "video_hosting": "Vimeo (Building Fund video)",
+    "membership_app": "Church Center"
+  }
+}

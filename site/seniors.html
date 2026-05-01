@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Seniors | FBCNB</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<!-- FBCNB-SCHEMA -->
+<!--
+  Canonical JSON-LD for fbcnb.org. Single source of truth.
+  When updating: edit ONLY this file, then run ../site/inject-schema.ps1
+  to propagate. Both build.py and build.ps1 also embed this verbatim.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Church", "LocalBusiness"],
+      "@id": "https://fbcnb.org/#church",
+      "name": "First Baptist Church New Braunfels",
+      "alternateName": "FBCNB",
+      "url": "https://fbcnb.org/",
+      "logo": "https://fbcnb.org/_img/church-logo.svg",
+      "image": "https://fbcnb.org/_img/church-logo.svg",
+      "description": "First Baptist Church of New Braunfels is a Southern Baptist Church that cooperates with the Southern Baptist of Texas Convention and Bluebonnet Baptist Association.",
+      "telephone": "+1-830-625-9124",
+      "email": "firstbaptist@fbcnb.org",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "230 S Guenther Ave",
+        "addressLocality": "New Braunfels",
+        "addressRegion": "TX",
+        "postalCode": "78130",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.7030,
+        "longitude": -98.1245
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "12:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/fbcnb",
+        "https://www.instagram.com/fbcnb",
+        "https://www.youtube.com/@fbcnb"
+      ],
+      "department": [
+        { "@type": "Organization", "name": "First Baptist Kids Academy", "url": "https://fbcnb.org/kidsacademy/" }
+      ]
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-930",
+      "name": "Sunday Worship Service (9:30 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "09:30",
+        "endTime": "10:45"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with congregational singing led by praise team, band, and choir; expositional preaching; prayer and Scripture reading. Small Groups for all ages also at 9:30 AM."
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-1100",
+      "name": "Sunday Worship Service (11:00 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "11:00",
+        "endTime": "12:15"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with ASL interpretation at the front-left of the Sanctuary. Nursery available for infants through 4-year-olds.",
+      "accessibilityFeature": ["signLanguage"]
+    }
+  ]
+}
+</script>
+<!-- /FBCNB-SCHEMA -->
+
+</head>
+<body>
+<header class="site-header over-hero">
+  <div class="inner">
+    <a class="brand-mark" href="index.html">
+      <svg class="brand-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="3"  y="2"  width="14" height="14" fill="currentColor"/>
+  <rect x="23" y="2"  width="14" height="14" fill="currentColor"/>
+  <rect x="3"  y="22" width="14" height="14" fill="currentColor"/>
+  <rect x="23" y="22" width="14" height="14" fill="currentColor"/>
+  <rect x="18" y="14" width="4"  height="12" fill="currentColor"/>
+</svg>
+      <span class="brand-text">FIRST BAPTIST<span class="sub">NEW BRAUNFELS</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="discover.html">DISCOVER</a>
+      <a href="connect.html">CONNECT</a>
+      <a href="grow.html">GROW</a>
+      <a href="serve.html">SERVE</a>
+      <a href="kidsacademy.html">KIDS ACADEMY</a>
+      <span class="search-icon" aria-hidden="true"></span>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO (text-only) -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <p class="eyebrow">Adults 55+</p>
+    <h1>Senior Adults</h1>
+    <p class="lede">Reaching this strategic generation for Jesus Christ &mdash; through Bible study, prayer, music, fellowship, and the chance to be a lighthouse for the Gospel across our community.</p>
+  </div>
+</section>
+
+<div class="notice">Static preview clone &mdash; live site at <a href="https://fbcnb.org" target="_blank" rel="noopener">fbcnb.org</a></div>
+
+<!-- LEDE -->
+<section class="audience-lede">
+  <p class="eyebrow">Heart of this Ministry</p>
+  <h2>To fall deeper in love with Jesus Christ</h2>
+  <p>The challenge before us is to engage this vital segment of our society with the powerful Gospel of God's only Son &mdash; and to let Him be the difference He wants to be in all of us.</p>
+</section>
+
+<!-- WORSHIP / MUSIC RHYTHM -->
+<section class="rhythm-section">
+  <div class="rhythm-inner">
+    <h2 class="section-eyebrow">Music &amp; Worship</h2>
+    <ul class="rhythm-cards">
+      <li class="rhythm-card">
+        <p class="rhythm-when">Last Sunday of most months &middot; 5:00 PM</p>
+        <h3>Hymn Sing</h3>
+        <p>All generations welcome. 2026 dates: Jan 18, Feb 22, Mar 22, Apr 19, May 31, Jun 28.</p>
+        <span class="where">Rushing Hall</span>
+      </li>
+      <li class="rhythm-card">
+        <p class="rhythm-when">Tuesdays &middot; 10:00&ndash;11:30 AM</p>
+        <h3>SonShine Singers</h3>
+        <p>Our Senior Adult Choir &mdash; come sing the Lord's praises with joy regardless of experience level.</p>
+        <span class="where">Sept&ndash;May &middot; Rushing Hall &middot; Pastor James Passman, james@fbcnb.org</span>
+      </li>
+      <li class="rhythm-card">
+        <p class="rhythm-when">Tuesdays &middot; 9:00&ndash;10:00 AM</p>
+        <h3>Handchimes</h3>
+        <p>For musicians who enjoy creating music together with hand chimes.</p>
+        <span class="where">Sept&ndash;May &middot; Rushing Hall &middot; Tom Wideman, tom.wideman@juno.com</span>
+      </li>
+      <li class="rhythm-card">
+        <p class="rhythm-when">Mondays &middot; 10:30&ndash;11:30 AM</p>
+        <h3>Senior Adult Orchestra</h3>
+        <p>Remember how much fun band or orchestra was? Come enjoy that fun again in a small ensemble.</p>
+        <span class="where">Rushing Hall &middot; Tom Wideman, tom.wideman@juno.com</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- FELLOWSHIP RHYTHM -->
+<section class="rhythm-section" style="background: var(--paper); border-top: 0;">
+  <div class="rhythm-inner">
+    <h2 class="section-eyebrow">Fellowship &amp; Food</h2>
+    <ul class="rhythm-cards">
+      <li class="rhythm-card">
+        <p class="rhythm-when">Second Thursday &middot; 12:00&ndash;1:30 PM</p>
+        <h3>Senior Adult Luncheon</h3>
+        <p>$5 tickets &mdash; available the two Sundays before in Small Groups and at the Welcome Center. Feb &amp; Dec are catered banquets ($10).</p>
+        <span class="where">Sept&ndash;May &middot; Rushing Hall</span>
+      </li>
+      <li class="rhythm-card">
+        <p class="rhythm-when">First Thursday &middot; 7:00&ndash;8:00 AM</p>
+        <h3>Senior Adult Men's Breakfast</h3>
+        <p>Free breakfast with devotional, fellowship, and prayer for men 55+. Biscuits, sausage, gravy, and eggs. Bring a friend.</p>
+        <span class="where">Sept&ndash;May &middot; Gym &middot; Jim Fielder, jcfield45@gmail.com</span>
+      </li>
+    </ul>
+  </div>
+</section>
+<!-- FBCNB-NEWSLETTER -->
+<section class="newsletter-band" aria-label="Newsletter signup">
+  <div class="newsletter-inner">
+    <h2>Stay in the loop</h2>
+    <p class="lede">A short weekly note on this Sunday's sermon and what's coming up.</p>
+    <form class="newsletter-form" action="mailto:firstbaptist@fbcnb.org" method="post" enctype="text/plain">
+      <label>
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="newsletter-fineprint">We'll only email about church updates. Unsubscribe anytime.</p>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="ftr-cta">
+    <a class="btn-ghost" href="events.html">Events</a>
+    <a class="btn-ghost" href="give.html">Giving</a>
+  </div>
+  <div class="ftr-cols">
+    <div>
+      <h4>First Baptist Church</h4>
+      230 S Guenther Ave<br/>
+      New Braunfels, Texas 78130<br/>
+      830-625-9124<br/>
+      <a href="mailto:firstbaptist@fbcnb.org">firstbaptist@fbcnb.org</a>
+    </div>
+    <div>
+      <h4>Sunday Mornings</h4>
+      9:30 &amp; 11:00 - Worship<br/>
+      9:30 - Small Groups
+    </div>
+    <div>
+      <h4>Connect</h4>
+      Facebook &middot; Instagram &middot; YouTube<br/>
+      <a href="connect.html">Connect Card</a><br/>
+      <a href="forms.html">Prayer Request</a>
+    </div>
+  </div>
+  <div class="copyright">
+    Static preview rebuilt from fbcnb.org content. Original site &copy; First Baptist Church New Braunfels.
+  </div>
+</footer>
+</body>
+</html>

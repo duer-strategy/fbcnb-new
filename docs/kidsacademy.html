@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kids Academy | FBCNB</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<!-- FBCNB-SCHEMA -->
+<!--
+  Canonical JSON-LD for fbcnb.org. Single source of truth.
+  When updating: edit ONLY this file, then run ../site/inject-schema.ps1
+  to propagate. Both build.py and build.ps1 also embed this verbatim.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Church", "LocalBusiness"],
+      "@id": "https://fbcnb.org/#church",
+      "name": "First Baptist Church New Braunfels",
+      "alternateName": "FBCNB",
+      "url": "https://fbcnb.org/",
+      "logo": "https://fbcnb.org/_img/church-logo.svg",
+      "image": "https://fbcnb.org/_img/church-logo.svg",
+      "description": "First Baptist Church of New Braunfels is a Southern Baptist Church that cooperates with the Southern Baptist of Texas Convention and Bluebonnet Baptist Association.",
+      "telephone": "+1-830-625-9124",
+      "email": "firstbaptist@fbcnb.org",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "230 S Guenther Ave",
+        "addressLocality": "New Braunfels",
+        "addressRegion": "TX",
+        "postalCode": "78130",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.7030,
+        "longitude": -98.1245
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "09:00",
+          "closes": "12:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/fbcnb",
+        "https://www.instagram.com/fbcnb",
+        "https://www.youtube.com/@fbcnb"
+      ],
+      "department": [
+        { "@type": "Organization", "name": "First Baptist Kids Academy", "url": "https://fbcnb.org/kidsacademy/" }
+      ]
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-930",
+      "name": "Sunday Worship Service (9:30 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "09:30",
+        "endTime": "10:45"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with congregational singing led by praise team, band, and choir; expositional preaching; prayer and Scripture reading. Small Groups for all ages also at 9:30 AM."
+    },
+    {
+      "@type": "Event",
+      "@id": "https://fbcnb.org/#sunday-worship-1100",
+      "name": "Sunday Worship Service (11:00 AM)",
+      "eventSchedule": {
+        "@type": "Schedule",
+        "repeatFrequency": "P1W",
+        "byDay": "https://schema.org/Sunday",
+        "startTime": "11:00",
+        "endTime": "12:15"
+      },
+      "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "location": { "@id": "https://fbcnb.org/#church" },
+      "organizer": { "@id": "https://fbcnb.org/#church" },
+      "isAccessibleForFree": true,
+      "description": "In-person worship service with ASL interpretation at the front-left of the Sanctuary. Nursery available for infants through 4-year-olds.",
+      "accessibilityFeature": ["signLanguage"]
+    }
+  ]
+}
+</script>
+<!-- /FBCNB-SCHEMA -->
+
+</head>
+<body>
+<header class="site-header over-hero">
+  <div class="inner">
+    <a class="brand-mark" href="index.html">
+      <svg class="brand-icon" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="3"  y="2"  width="14" height="14" fill="currentColor"/>
+        <rect x="23" y="2"  width="14" height="14" fill="currentColor"/>
+        <rect x="3"  y="22" width="14" height="14" fill="currentColor"/>
+        <rect x="23" y="22" width="14" height="14" fill="currentColor"/>
+        <rect x="18" y="14" width="4"  height="12" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">FIRST BAPTIST<span class="sub">NEW BRAUNFELS</span></span>
+    </a>
+    <nav class="site-nav">
+      <a href="discover.html">DISCOVER</a>
+      <a href="connect.html">CONNECT</a>
+      <a href="grow.html">GROW</a>
+      <a href="serve.html">SERVE</a>
+      <a href="kidsacademy.html">KIDS ACADEMY</a>
+      <span class="search-icon" aria-hidden="true"></span>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="background-image: url('images/childrenheader.jpg');">
+  <div class="hero-inner"><h1>KIDS ACADEMY</h1></div>
+</section>
+
+<div class="notice">Static preview clone &mdash; live site at <a href="https://fbcnb.org" target="_blank" rel="noopener">fbcnb.org</a></div>
+
+<article>
+<h2>Location</h2>
+<p>Children's Entrance of First Baptist Church New Braunfels<br/>
+290 S Guenther Ave<br/>
+New Braunfels, TX 78130</p>
+
+<p style="text-align:center; margin: 24px 0;">
+  <a class="btn-outline" href="https://www.google.com/maps/search/?api=1&query=290+S+Guenther+Ave+New+Braunfels+TX+78130" target="_blank" rel="noopener">View on Google Maps</a>
+</p>
+
+<h2>Why We're Here</h2>
+<p>The purpose of First Baptist Kids Academy is to support the home and extend the ministry of First Baptist Church into our community by providing biblically based, age-appropriate education for preschoolers and children in a loving and safe environment which allows for their spiritual, mental, physical, and social development.</p>
+<p>It is our goal to provide your children with hands-on engaging experiences at First Baptist Kids Academy. We want to support your preschool and homeschooling journey, as well as engage our students in Biblical interactive learning. Each year we look forward to offering new and exciting things, and we're so blessed to be able to serve our FBKA families.</p>
+
+<h2>Description</h2>
+<p>Kids Academy is for children 3 months old through 6th grade. Kids Academy is two days a week, either Mondays &amp; Wednesdays or Tuesdays &amp; Thursdays.</p>
+
+<h3>Preschool program</h3>
+<p>For students ages 3 months through PreK. We support families of these ages with age-appropriate social and academic education.</p>
+
+<h3>Homeschool program</h3>
+<p>For students in Kindergarten through 6th grade. We focus on Bible, math*, and science and offer music and PE as well as other electives. Kinder-2nd Grade focus on reading** as well.</p>
+<p style="font-size:15px; color:var(--muted); font-style:italic;">
+* Students in 3rd-5th Grade will take a math placement test in May.<br/>
+** Students in K-2nd Grade will take a reading placement test in May.
+</p>
+
+<h2>Students with Special Needs</h2>
+<p>While we strive to be inclusive of all children, including those with special needs, our program is not equipped to provide for every situation. If your child is not independent according to his or her biological age, we may not be able to accommodate his or her need for extra help in the classroom. Please speak with Director <strong>Lesli Pearson</strong> before registering to determine whether our program is the right fit to accommodate any special needs your child may have.</p>
+
+<h2>2026-2027 School Year</h2>
+<p>We are excited to begin planning for the 2026&ndash;2027 school year and would like to share important information about registration and our school calendar.</p>
+
+<h3>Register Online &mdash; Opens Feb 16</h3>
+<p>This year, registration will be completed online. Registration will be open to the public on <strong>February 16, 2026</strong>. There will be a $25 registration fee per student at the time of submission. If your child is accepted, this $25 will be applied toward the $300 enrollment fee, leaving a remaining balance of $275 that will be due to secure your spot by February 26. We encourage families to complete the process as early as possible to secure a spot, as availability is limited.</p>
+
+<h3>Tuition Cost Per Student</h3>
+<ul>
+  <li>$260 &mdash; Preschool Monthly Tuition</li>
+  <li>$285 &mdash; Kinder-6th Grade Monthly Tuition</li>
+</ul>
+
+<h3>Schedule</h3>
+<ul>
+  <li>Monday/Wednesday classes go through 4th grade.</li>
+  <li>Tuesday/Thursday classes go through 6th grade.</li>
+</ul>
+
+<h3>Important Dates</h3>
+<ul>
+  <li>Meet the Teacher: August 28</li>
+  <li>First Day of School: August 31 and September 1</li>
+  <li>First Day Back After Christmas: January 6&ndash;7</li>
+  <li>Last Day of School: May 19&ndash;20</li>
+</ul>
+
+<h3>School Holidays</h3>
+<ul>
+  <li>Labor Day: September 7&ndash;8</li>
+  <li>Columbus Day: October 12&ndash;13</li>
+  <li>Thanksgiving Break: November 23&ndash;26</li>
+  <li>Christmas Break: December 21&ndash;January 5</li>
+  <li>President's Day: February 15&ndash;16</li>
+  <li>Spring Break: TBD</li>
+</ul>
+
+<p style="margin-top:24px;">We look forward to welcoming new families to FBKA.</p>
+
+<h2>2025-2026 Calendar</h2>
+
+<h3>Monday/Wednesday</h3>
+<ul>
+  <li>Spring Break: March 9-13, 2026</li>
+  <li>Last Day of School: May 20, 2026</li>
+  <li>We will not take Monday holidays</li>
+</ul>
+
+<h3>Tuesday/Thursday</h3>
+<ul>
+  <li>Spring Break: March 9-13, 2026</li>
+  <li>Last Day of School: May 21, 2026</li>
+</ul>
+
+<h3>Babies-PreK4 (2025-2026)</h3>
+<p><strong>9:00 AM - 2:30 PM</strong></p>
+<ul>
+  <li>$300 &mdash; Registration Fee</li>
+  <li>$250 &mdash; Monthly Tuition</li>
+</ul>
+
+<h3>Kinder-6th Grade (2025-2026)</h3>
+<p><strong>8:45 AM - 2:30 PM</strong></p>
+<ul>
+  <li>$300 &mdash; Registration Fee</li>
+  <li>$275 &mdash; Monthly Fee</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Contact Director <strong>Lesli Pearson</strong> at <a href="mailto:lesli@fbcnb.org">lesli@fbcnb.org</a> or (830) 625-9124 to inquire about openings.</p>
+<p>We're so excited about what God has in store for First Baptist Kids Academy!</p>
+
+<p style="text-align:center; margin: 32px 0;">
+  <a class="btn-outline" href="forms.html">Sign Up for a Tour</a>
+</p>
+</article>
+
+<!-- FBCNB-NEWSLETTER -->
+<section class="newsletter-band" aria-label="Newsletter signup">
+  <div class="newsletter-inner">
+    <h2>Stay in the loop</h2>
+    <p class="lede">A short weekly note on this Sunday's sermon and what's coming up.</p>
+    <form class="newsletter-form" action="mailto:firstbaptist@fbcnb.org" method="post" enctype="text/plain">
+      <label>
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="newsletter-fineprint">We'll only email about church updates. Unsubscribe anytime.</p>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="ftr-cta">
+    <a class="btn-ghost" href="events.html">Events</a>
+    <a class="btn-ghost" href="give.html">Giving</a>
+  </div>
+  <div class="ftr-cols">
+    <div>
+      <h4>First Baptist Church</h4>
+      230 S Guenther Ave<br/>
+      New Braunfels, Texas 78130<br/>
+      830-625-9124<br/>
+      <a href="mailto:firstbaptist@fbcnb.org">firstbaptist@fbcnb.org</a>
+    </div>
+    <div>
+      <h4>Sunday Mornings</h4>
+      9:30 &amp; 11:00 - Worship<br/>
+      9:30 - Small Groups
+    </div>
+    <div>
+      <h4>Connect</h4>
+      Facebook &middot; Instagram &middot; YouTube<br/>
+      <a href="connect.html">Connect Card</a><br/>
+      <a href="forms.html">Prayer Request</a>
+    </div>
+  </div>
+  <div class="copyright">
+    Static preview rebuilt from fbcnb.org content. Original site &copy; First Baptist Church New Braunfels.
+  </div>
+</footer>
+</body>
+</html>
